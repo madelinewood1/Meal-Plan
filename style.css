@@ -13,3 +13,5 @@ section{width:86%;margin:42px auto 80px}h2{font-size:clamp(32px,3vw,52px);line-h
 .cookTip{padding:16px 18px;background:#fff1df;color:#553922;margin:20px 0;border-radius:14px}
 dialog ol li::marker{color:#27593e;font-weight:700}
 dialog ol li{line-height:1.6;padding-left:5px}
+
+.collections{margin:0 0 20px}.collections button{padding:9px 18px}#amount strong{color:#305e3c}
