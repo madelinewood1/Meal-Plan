@@ -11,7 +11,7 @@ Choose Plan My Week to set a budget, days, dietary restrictions, equipment and t
 - index.html and style.css provide the responsive interface.
 - app.js contains the planner, recipe methods, shopping calculations, storage and views.
 - recipes.json contains a food table and 79 recipes. Food rows store name, amount, unit, USD, kcal, protein grams and grocery category. Recipes reference zero-based ingredient IDs, method, meal type and photo tile.
-- hero.jpg, variety.jpg, desserts.jpg and meals.jpg are AI-generated illustrations of serving ideas. 34 food photos are shared across related recipes.
+- hero.jpg shows teriyaki chicken rice. The nine sheets in photos/ contain individual AI-generated serving illustrations. Each recipe uses its own zero-based image index in row-major order, nine per sheet. The same image appears on its card and in the recipe dialog.
 
 For GitHub Pages push these files to main. In Settings → Pages select Deploy from a branch, main and / (root). No build, accounts or API keys required.
 

@@ -11,7 +11,7 @@ eggs:[3,5,5,'Stovetop'], soup:[5,10,4,'Stovetop'], noodle:[5,15,4,'Stovetop'],
 fried:[4,12,10,'Stovetop'], bake:[12,22,0,'Oven'], pizza:[7,13,0,'Oven'],
 layer:[4,0,0,''],stack:[5,0,0,''],wrap:[5,0,0,''],toss:[5,0,0,''],
 heat:[4,8,1,'Microwave'],pasta:[5,14,3,'Stovetop'],pan:[5,10,8,'Stovetop']}
-fetch('recipes.json?v=4').then(x=>x.json()).then(([foods,recipes])=>{
+fetch('recipes.json?v=5').then(x=>x.json()).then(([foods,recipes])=>{
  F=foods;R=recipes.map((r,id)=>{
  let [a,c,h,tool]=r.timing||methods[r.method],val=i=>sum(r.ids.map(j=>F[j][i]))
  return {...r,id,a,c,h,tool,total:a+c+(r.wait||0),cost:val(3),cal:val(4),protein:val(5),level:r.method=='pan'?1:0}
@@ -29,11 +29,14 @@ function modal(html){pop.innerHTML=btn('×','pop.close()','close')+html;pop.quer
 function go(n){page=n;pop.close();filter=query='';draw();scrollTo(0,0)}
 function heart(id){return btn(s.fav.includes(id)?'♥':'♡',`favorite(${id})`, 'heart '+(s.fav.includes(id)?'saved':'')).replace('<button','<button aria-label="Toggle favorite" aria-pressed="'+s.fav.includes(id)+'"')}
 function favorite(id){s.fav=s.fav.includes(id)?s.fav.filter(x=>x!=id):[...s.fav,id];save();draw();if(pop.open)pop.querySelector('.heart').outerHTML=heart(id)}
-function dessertPhoto(i){return `background-image:url(desserts.jpg);background-position:${i%3*50}% ${Math.floor(i/3)*50}%`}
-function photoStyle(i){return `background-image:url(variety.jpg);background-size:400% auto;background-position:${(i%4)*100/3}% ${Math.floor(i/4)*100/3}%`}
+function dishImage(r,detail=false){
+ const col=r.img%3,row=Math.floor(r.img/3)%3
+ const pos=detail?[4.19,50,95.81]:[6.52,50,93.48]
+ return `<span class="dish ${detail?'fullDish':''}" role="img" aria-label="${r.name}" style="background-image:url(photos/set-${Math.floor(r.img/9)}.jpg);background-position:${[0.6,50,99.4][col]}% ${pos[row]}%"></span>`
+}
 function card(id,k=-1){
  let r=R[id],batch=k>=0&&schedule().batches.find(x=>x.slots.includes(k)),prev=batch&&batch.slots[0]!==k,b=!!batch
- return `<article><button class="photo" aria-label="Open ${r.name}" onclick="recipe(${id})" style="${r.img>=25?dessertPhoto(r.img-25):r.img>=9?photoStyle(r.img-9):`background-position:${r.img%3*50}% ${Math.floor(r.img/3)*50}%`}"></button>${heart(id)}<div class=pad><span class=tag>${(types[r.t]||'Desserts')}</span>${btn(r.name,'recipe('+id+')','title')}<p>◷ ${r.total} min · ${money(r.cost)} / serving</p><small>${r.cal} kcal · ${r.protein} g protein · ${skills[r.level]}</small>${k<0?'':`<p><small>${r.a} min prep + ${r.c} min cook<br>${b?(prev?'Leftovers':'Prepped ahead'):'Make fresh'} · ${b?finish(r):r.total} min to serve</small></p><div class=row>${btn('Swap','swap('+k+')')}${check('m'+k,'Done')}</div>`}</div></article>`
+ return `<article><button class="photo" aria-label="Open ${r.name}" onclick="recipe(${id})">${dishImage(r)}</button>${heart(id)}<div class=pad><span class=tag>${(types[r.t]||'Desserts')}</span>${btn(r.name,'recipe('+id+')','title')}<p>◷ ${r.total} min · ${money(r.cost)} / serving</p><small>${r.cal} kcal · ${r.protein} g protein · ${skills[r.level]}</small>${k<0?'':`<p><small>${r.a} min prep + ${r.c} min cook<br>${b?(prev?'Leftovers':'Prepped ahead'):'Make fresh'} · ${b?finish(r):r.total} min to serve</small></p><div class=row>${btn('Swap','swap('+k+')')}${check('m'+k,'Done')}</div>`}</div></article>`
 }
 function draw(){
  $('nav').innerHTML=join(tabs.map((x,i)=>btn(x,'go('+i+')',i===page?'on':'')))
@@ -47,7 +50,7 @@ function draw(){
  if(page===5)body.innerHTML=pantry()
  if(page===4||page===6){body.innerHTML=`<div class=bar><input type=search aria-label="Search recipes" placeholder="Search recipes or ingredients" value="${esc(query)}" oninput="query=this.value;library()"><select aria-label="Filter recipes" onchange="filter=this.value;library()">${options(['All recipes',...types,'Desserts','Quick Meals','Fits my preferences'],filter)}</select></div><div class=grid id=results></div>`;library()}
 }
-const note='<p><small>U.S. measures are approximate. Wash fresh produce before preparing. Use fully cooked meats. Measure meats and tofu diced, cheese shredded, canned foods drained and pasta dry. Prices, nutrition and times are estimates. Photos illustrate meal styles. Check ingredient labels for allergens.</small></p>'
+const note='<p><small>U.S. measures are approximate. Wash fresh produce before preparing. Use fully cooked meats. Measure meats and tofu diced, cheese shredded, canned foods drained and pasta dry. Prices, nutrition and times are estimates. Images are AI-generated serving suggestions. Check ingredient labels for allergens.</small></p>'
 function library(){
  $('#results').innerHTML=join(R.filter(r=>(page==4||s.fav.includes(r.id))&&(r.name+' '+r.ids.map(j=>F[j][0]).join(' ')).toLowerCase().includes(query.toLowerCase())&&(!filter||filter=='All recipes'||filter==(types[r.t]||'Desserts')||filter=='Quick Meals'&&r.total<15||filter=='Fits my preferences'&&fits(r,s.p))).map(r=>card(r.id)))||'<p>No matches. Use the heart on a meal to save it to Favorites.</p>'
 }
@@ -57,7 +60,7 @@ function recipe(id,n=s.p.people){
  const prep=r.storage|| (r.method==='blend'?'Chill the liquid and wash produce ahead. Keep the banana whole until blending. Blend fresh and drink immediately.':r.c&&id!==63?'Divide into single servings in shallow containers. Label with the cooking date. Reheat one portion at a time in a vented microwave-safe dish, checking every 30 seconds until 165°F throughout.': 'Prepare components up to a day ahead. Keep wet fillings separate from dry ingredients, refrigerate perishables and assemble just before serving. Avoid freezing assembled meals.')
  const pairing=r.drinks?`<div class="box drinks"><h3>Drinks with dinner</h3><ul>${join(r.drinks.map(d=>'<li>'+d+'</li>'))}</ul><small>Optional, per person. Drinks are separate from grocery and nutrition totals. Check ingredients for allergens.</small></div>`:''
  
- modal(`<h2>${r.name}</h2><div class=row><label>Servings <input id=serv type=number min=1 max=210 value="${n}" oninput="scaleMeal(${id})"></label><div style="position:relative;width:60px;height:60px">${heart(id)}</div></div><p>${r.a} min prep · ${r.c} min cook · ${r.total} min total · ${r.wait?r.wait+' min chill · ':''}${id===78?'Freezer + ':''}${r.tool||'No cooking appliance'} · ${skills[r.level]}</p><p>${r.cal} kcal · ${r.protein} g protein · ${money(r.cost)} per serving</p><h3>Ingredients</h3><ul id=amount></ul><h3>Directions</h3><ol>${join(r.steps.map(step=>'<li>'+step+'</li>'))}</ol>${pairing}<h3>Prep & storage</h3><p>${prep}</p><p>${safety}</p><h3>Ingredient swap</h3><p>${r.swap} Recheck allergies and adjust shopping manually.</p>${r.source?'<p>Inspired by <a href="https://ohsweetbasil.com/easy-college-meals/" target="_blank" rel="noopener">Oh Sweet Basil’s easy college meals</a>.</p>':''}${note}`);scaleMeal(id)
+ modal(`<h2>${r.name}</h2>${dishImage(r,true)}<div class=row><label>Servings <input id=serv type=number min=1 max=210 value="${n}" oninput="scaleMeal(${id})"></label><div style="position:relative;width:60px;height:60px">${heart(id)}</div></div><p>${r.a} min prep · ${r.c} min cook · ${r.total} min total · ${r.wait?r.wait+' min chill · ':''}${id===78?'Freezer + ':''}${r.tool||'No cooking appliance'} · ${skills[r.level]}</p><p>${r.cal} kcal · ${r.protein} g protein · ${money(r.cost)} per serving</p><h3>Ingredients</h3><ul id=amount></ul><h3>Directions</h3><ol>${join(r.steps.map(step=>'<li>'+step+'</li>'))}</ol><aside class="cookTip"><strong>Kitchen tip</strong><br>${r.tip}</aside>${pairing}<h3>Prep & storage</h3><p>${prep}</p><p>${safety}</p><h3>Ingredient swap</h3><p>${r.swap} Recheck allergies and adjust shopping manually.</p>${r.source?'<p>Inspired by <a href="https://ohsweetbasil.com/easy-college-meals/" target="_blank" rel="noopener">Oh Sweet Basil’s easy college meals</a>.</p>':''}${note}`);scaleMeal(id)
 }
 // Approximate US teaspoons per serving, keyed by food ID. Scale before formatting.
 const volumes = {
