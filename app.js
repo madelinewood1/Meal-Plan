@@ -38,7 +38,7 @@ function draw(){
  if(page===5)body.innerHTML=pantry()
  if(page===4||page===6){body.innerHTML=`<div class=bar><input type=search aria-label="Search recipes" placeholder="Search recipes or ingredients" value="${esc(query)}" oninput="query=this.value;library()"><select aria-label="Filter recipes" onchange="filter=this.value;library()">${options(['All recipes',...types,'Quick Meals','Fits my preferences'],filter)}</select></div><div class=grid id=results></div>`;library()}
 }
-const note='<p><small>Prices, nutrition and times are estimates. Photos illustrate meal styles. Check ingredient labels for allergens.</small></p>'
+const note='<p><small>U.S. measures are approximate. Measure meats and tofu diced, cheese shredded, canned foods drained and pasta dry. Prices, nutrition and times are estimates. Photos illustrate meal styles. Check ingredient labels for allergens.</small></p>'
 function library(){
  $('#results').innerHTML=join(R.filter(r=>(page==4||s.fav.includes(r.id))&&(r.name+' '+r.ids.map(j=>F[j][0]).join(' ')).toLowerCase().includes(query.toLowerCase())&&(!filter||filter=='All recipes'||filter==types[r.t]||filter=='Quick Meals'&&r.total<15||filter=='Fits my preferences'&&fits(r,s.p))).map(r=>card(r.id)))||'<p>No matches. Use the heart on a meal to save it to Favorites.</p>'
 }
@@ -47,7 +47,33 @@ function recipe(id,n=s.p.people){
  let r=R[id],m=methods[r.method]
  modal(`<h2>${r.name}</h2><div class=row><label>Servings <input id=serv type=number min=1 max=210 value="${n}" oninput="scaleMeal(${id})"></label><div style="position:relative;width:60px;height:60px">${heart(id)}</div></div><p>${r.a} min prep · ${r.c} min cook · ${r.total} min total · ${r.tool||'No cooking appliance'} · ${skills[r.level]}</p><p>${r.cal} kcal · ${r.protein} g protein · ${money(r.cost)} per serving</p><ul id=amount></ul><ol><li>Wash, trim and slice fresh produce. Drain canned items, rinse beans and dice any large pieces of protein. Use fully cooked, ready-to-eat proteins and rice.</li><li>${m[4]}</li><li>${m[5]}</li></ol><h3>Prep & storage</h3><p>${r.c?'Cook as directed, divide into labeled portions. Reheat covered with a splash of water until hot throughout, about 3 minutes.':'Portion ingredients separately up to one day ahead, keeping bread dry and fruit whole. Refrigerate perishables. Assemble cold just before eating. Avoid freezing assembled meals.'}</p><p>${safety}</p><p>Substitution · ${r.t===0&&!['stack','wrap'].includes(r.method)?'Swap fruit or seeds for an equal weight of diced pear.':'Replace the main protein with an equal portion of drained chickpeas or ready-to-eat tofu.'} Recheck allergies and adjust shopping manually.</p>${note}`);scaleMeal(id)
 }
-function scaleMeal(id){let el=$('#serv'),n=+el.value;$('#amount').innerHTML=n&&el.validity.valid?join(R[id].ids.map(j=>`<li>${F[j][1]*n} ${F[j][2]} · ${F[j][0]} — ${money(F[j][3]*n)}</li>`))+'Total '+money(R[id].cost*n):'Choose 1–210 whole servings.'}
+// Approximate US teaspoons per serving, keyed by food ID. Scale before formatting.
+const volumes = {
+  1:19, 6:56, 9:34, 10:48, 11:45, 12:30, 13:32, 14:32, 15:39,
+  16:39, 17:12, 19:36, 22:45, 23:42, 25:32, 26:32, 27:6, 28:9,
+  29:40, 30:24, 31:9, 32:9, 33:2, 34:24, 35:0.375, 36:4, 37:2
+}
+function fraction(value) {
+  const whole=Math.floor(value)
+  const part=['','⅛','¼','⅜','½','⅝','¾','⅞'][Math.round((value-whole)*8)]
+  return (whole||'')+part
+}
+function measure(id, servings) {
+  const [,qty,unit]=F[id]
+  if (unit==='each'||unit==='slices') return fraction(qty*servings)+' '+unit
+  let left=volumes[id]*servings
+  if (left%16===0 && left%48!==0) {
+    return (Math.floor(left/48)||'')+(left%48===16?'⅓':'⅔')+(left>48?' cups':' cup')
+  }
+  const parts=[]
+  for (const [size,label] of [[48,'cup'],[3,'tablespoon'],[1,'teaspoon']]) {
+    const amount=size===48?Math.floor(left/12)/4:size===3?Math.floor(left/3):left
+    if (amount) parts.push(fraction(amount)+' '+label+(amount>1?'s':''))
+    left-=amount*size
+  }
+  return parts.join(' + ')
+}
+function scaleMeal(id){let el=$('#serv'),n=+el.value;$('#amount').innerHTML=n&&el.validity.valid?join(R[id].ids.map(j=>`<li>${measure(j,n)} · ${F[j][0]} — ${money(F[j][3]*n)}</li>`))+'Total '+money(R[id].cost*n):'Choose 1–210 whole servings.'}
 function boxes(name,label,items,p=s.p){return `<fieldset><legend>${label}</legend><div class=row>${join(items.map(x=>`<label><input name=${name} type=checkbox value="${x}" ${p[name].includes(x)?'checked':''}> ${x}</label>`))}</div></fieldset>`}
 function setup(){
  let p=s.p
@@ -145,7 +171,7 @@ function groceries(){
  let counts={};s.plan.forEach(i=>R[i].ids.forEach(j=>counts[j]=(counts[j]||0)+s.p.people))
  return '<div class=bar><h3>Estimated total · '+money(totalCost())+'</h3>'+btn('Print list','window.print()')+'</div><p class=noprint>Choose “Have it” to move the full quantity to My Pantry.</p>'+join(['Fruits and vegetables','Meat and protein','Dairy and eggs','Grains and bread','Frozen foods','Pantry items','Seasonings and sauces'].map((name,i)=>{
  let rows=join(Object.keys(counts).filter(j=>F[j][6]==i&&!owned(+j,s.p)).map(j=>{
- let [n,q,u,c]=F[j];return '<div class=bar>'+check('g'+j,n+' · '+q*counts[j]+' '+u)+'<div>'+money(c*counts[j])+' '+btn('Have it','stock('+j+')')+'</div></div>'
+ let [n,,,c]=F[j];return '<div class=bar>'+check('g'+j,n+' · '+measure(j,counts[j]))+'<div>'+money(c*counts[j])+' '+btn('Have it','stock('+j+')')+'</div></div>'
  }));return rows?'<div class=box><h3>'+name+'</h3>'+rows+'</div>':''
  }))+'<p>Stocked items are excluded. Prices reflect quantities used, excluding package rounding.</p>'
 }
