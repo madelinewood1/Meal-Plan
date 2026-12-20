@@ -109,22 +109,22 @@
    1
   ],
   [
-   "ready-to-eat tofu",
-   150.0,
-   "g",
-   0.85,
-   180,
-   18,
-   1
+   "English muffin",
+   1,
+   "each",
+   0.4,
+   135,
+   5,
+   3
   ],
   [
-   "canned tuna",
-   100.0,
+   "romaine lettuce",
+   45,
    "g",
-   1.0,
-   120,
-   26,
-   1
+   0.28,
+   8,
+   1,
+   0
   ],
   [
    "turkey slices",
@@ -136,12 +136,12 @@
    1
   ],
   [
-   "canned lentils",
-   160.0,
+   "fully cooked ground beef",
+   85,
    "g",
-   0.6,
-   185,
-   14,
+   1.4,
+   210,
+   22,
    1
   ],
   [
@@ -485,6 +485,186 @@
    12,
    1,
    5
+  ],
+  [
+   "egg-free anchovy-free Caesar dressing",
+   30,
+   "ml",
+   0.25,
+   120,
+   1,
+   6
+  ],
+  [
+   "grated Parmesan",
+   10,
+   "g",
+   0.2,
+   42,
+   4,
+   2
+  ],
+  [
+   "strawberry jam",
+   20,
+   "g",
+   0.12,
+   50,
+   0,
+   5
+  ],
+  [
+   "fresh basil leaves",
+   6,
+   "each",
+   0.2,
+   1,
+   0,
+   0
+  ],
+  [
+   "whole wheat crackers",
+   8,
+   "each",
+   0.35,
+   130,
+   3,
+   3
+  ],
+  [
+   "hummus",
+   80,
+   "g",
+   0.6,
+   170,
+   6,
+   1
+  ],
+  [
+   "dairy-free buffalo sauce",
+   15,
+   "ml",
+   0.15,
+   15,
+   0,
+   6
+  ],
+  [
+   "ranch dressing",
+   15,
+   "ml",
+   0.15,
+   65,
+   0,
+   6
+  ],
+  [
+   "bell pepper",
+   1,
+   "each",
+   0.7,
+   30,
+   1,
+   0
+  ],
+  [
+   "taco seasoning",
+   3,
+   "g",
+   0.08,
+   10,
+   0,
+   6
+  ],
+  [
+   "elbow macaroni",
+   85,
+   "g",
+   0.25,
+   310,
+   11,
+   3
+  ],
+  [
+   "milk",
+   120,
+   "ml",
+   0.17,
+   60,
+   4,
+   2
+  ],
+  [
+   "canned kidney beans",
+   90,
+   "g",
+   0.32,
+   105,
+   7,
+   1
+  ],
+  [
+   "canned diced tomatoes",
+   120,
+   "g",
+   0.35,
+   25,
+   1,
+   5
+  ],
+  [
+   "spaghetti, broken into short pieces",
+   85,
+   "g",
+   0.25,
+   310,
+   11,
+   3
+  ],
+  [
+   "garlic cloves",
+   2,
+   "each",
+   0.1,
+   8,
+   0,
+   0
+  ],
+  [
+   "red pepper flakes",
+   0.5,
+   "g",
+   0.03,
+   1,
+   0,
+   6
+  ],
+  [
+   "ready-to-serve creamy tomato soup",
+   240,
+   "ml",
+   0.8,
+   160,
+   3,
+   5
+  ],
+  [
+   "fully cooked bacon",
+   3,
+   "slices",
+   1.1,
+   125,
+   9,
+   1
+  ],
+  [
+   "fully cooked beef meatballs",
+   4,
+   "each",
+   1.4,
+   260,
+   17,
+   1
   ]
  ],
  [
@@ -622,7 +802,7 @@
     "Toast in a dry skillet over medium-low heat for 2–3 minutes per side until crisp and melted.",
     "Rest a minute, cut into wedges and dip in salsa."
    ],
-   "swap": "Try drained lentils instead of black beans.",
+   "swap": "Try kidney beans instead of black beans.",
    "source": false,
    "tip": "Check the underside after 2 minutes. If the cheese is still firm but the tortilla is brown, lower the heat and cover briefly."
   },
@@ -738,27 +918,32 @@
    "tip": "If the peanut swirl is too thick, stir in another teaspoon of the measured yogurt. Drag a spoon through the layers once for a ribbon effect."
   },
   {
+   "name": "Egg & cheddar English muffin",
    "t": 0,
-   "name": "Cinnamon raisin breakfast potato",
-   "img": 11,
-   "method": "spud",
    "ids": [
-    39,
-    27,
-    31,
-    35
+    12,
+    19,
+    17,
+    37
+   ],
+   "img": 81,
+   "method": "muffin",
+   "timing": [
+    3,
+    6,
+    4,
+    "Stovetop"
    ],
    "steps": [
-    "Use a medium russet without green spots. Cook it unwrapped on a microwave-safe plate, never in foil.",
-    "Scrub the potato thoroughly and pat it dry.",
-    "Pierce the skin on all sides with a fork and place the potato on a microwave-safe plate.",
-    "Microwave on high 5–8 minutes, turning halfway, until a fork goes through easily.",
-    "Rest 2 minutes. Split carefully away from the steam and fluff the flesh.",
-    "Swirl peanut butter into the center and scatter raisins and cinnamon on top."
+    "Split the muffin with a fork to keep the craggy edges.",
+    "Toast both halves cut-side down in a dry skillet over medium heat for 2 minutes. Set aside.",
+    "Beat the eggs in a cup. Lower the heat and coat the skillet with oil.",
+    "Pour in the eggs. As the edges set, fold them inward to make a square about the size of the muffin.",
+    "Cook until the middle reaches 160°F. Add cheddar and cover briefly to melt.",
+    "Slide the egg onto the toasted muffin, close and let stand a minute before eating."
    ],
-   "swap": "Try a sweet potato in place of the russet.",
-   "source": false,
-   "tip": "If the center feels firm, microwave in 30-second intervals. Once soft, open the potato and work the peanut butter down into the warm flesh."
+   "tip": "If the egg spreads too far, fold it in half twice while still flexible.",
+   "swap": "Try mozzarella instead of cheddar."
   },
   {
    "t": 0,
@@ -911,26 +1096,32 @@
    "tip": "If the tortilla starts splitting, remove a spoonful of filling and serve it alongside. Keep the seam underneath when packing."
   },
   {
-   "name": "Tofu scramble wrap",
+   "name": "Turkey & egg breakfast burrito",
    "t": 0,
-   "img": 19,
-   "method": "wrap",
    "ids": [
     20,
-    12,
+    19,
+    14,
+    17
+   ],
+   "img": 82,
+   "method": "burrito",
+   "timing": [
+    4,
     6,
-    32
+    5,
+    "Stovetop"
    ],
    "steps": [
-    "Choose firm tofu explicitly labeled ready to eat. Drain it and press gently between clean towels to remove surface moisture.",
-    "Wash the spinach and dry it well. Lay the tortilla flat on a clean board.",
-    "Break tofu into small curds about the size of scrambled egg pieces. Drain watery salsa before folding it in.",
-    "Mix with drained salsa until coated, breaking up large pieces.",
-    "Line tortilla with dry spinach and spoon tofu across the leaves.",
-    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+    "Slice the turkey into short strips and shred the cheese.",
+    "Warm the tortilla briefly on each side in a dry nonstick skillet. Keep covered on a plate.",
+    "Beat eggs until uniform. Warm the turkey in the skillet over medium-low heat.",
+    "Pour in eggs and sweep a spatula across the bottom until set and 160°F throughout.",
+    "Sprinkle cheddar down the middle of the tortilla and spoon the scramble over it.",
+    "Fold the sides inward, tuck the lower edge over the eggs and roll tightly. Rest seam-side down."
    ],
-   "swap": "Use drained chickpeas instead of tofu.",
-   "tip": "If liquid collects in the bowl, lift the filling out with a slotted spoon. Let the spinach shield the tortilla from the moist center."
+   "tip": "Let steam escape briefly before wrapping to keep the tortilla from getting wet.",
+   "swap": "Replace turkey with cooked chicken."
   },
   {
    "name": "Garden chicken wrap",
@@ -977,26 +1168,33 @@
    "tip": "Press the seam gently against the board and cut on a diagonal. Keep the avocado covered by the tortilla to slow browning."
   },
   {
-   "name": "Tuna cucumber wrap",
+   "name": "Chicken ranch crunch wrap",
    "t": 1,
-   "img": 22,
-   "method": "wrap",
    "ids": [
     20,
-    13,
+    9,
     5,
-    16
+    6,
+    61
+   ],
+   "img": 99,
+   "method": "wrap",
+   "timing": [
+    5,
+    0,
+    0,
+    ""
    ],
    "steps": [
-    "Use plain, unsweetened Greek yogurt. Cut the cucumber lengthwise and scrape out the watery seed channel with a teaspoon.",
-    "Open the tuna and tip it into a fine strainer over the sink.",
-    "Press the tuna against a strainer until it stops dripping. Break up any compact chunks before adding yogurt.",
-    "Stir in yogurt a spoonful at a time until just creamy. Serve extra yogurt alongside.",
-    "Cut cucumber into matchsticks and arrange over tuna on the tortilla.",
-    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+    "Rinse spinach and cucumber, then dry them thoroughly.",
+    "Halve the cucumber lengthwise and scoop out the watery center.",
+    "Cut cucumber into matchsticks. Slice fully cooked chicken into strips.",
+    "Toss chicken with ranch in a small bowl until lightly coated.",
+    "Line the tortilla with spinach and pile chicken and cucumber down the middle.",
+    "Tuck both ends in and roll tightly. Rest on the seam before slicing."
    ],
-   "swap": "Use drained canned salmon instead of tuna.",
-   "tip": "The filling should hold its shape on a spoon. If it looks loose, leave excess yogurt in the bowl and serve it as a dip."
+   "tip": "If packing ahead, take ranch in a separate cup.",
+   "swap": "Try sliced turkey in place of chicken."
   },
   {
    "name": "Southwest bean wrap",
@@ -1087,68 +1285,88 @@
    "tip": "Tilt the bowl before serving. If liquid pools at the bottom, use a slotted spoon to transfer the salad and spoon a little juice over each bowl."
   },
   {
-   "name": "Lime lentil salad",
+   "name": "Chicken Caesar wrap",
    "t": 1,
-   "img": 27,
-   "method": "toss",
    "ids": [
-    15,
-    5,
-    8,
-    28
-   ],
-   "steps": [
-    "Choose firm canned lentils that hold their shape. Rinse the lime before cutting it crosswise.",
-    "Rinse lentils gently so they stay intact.",
-    "Let the lentils drain while you prepare the cucumber. Avoid pressing them through the strainer.",
-    "Dice cucumber and pat it dry.",
-    "Squeeze lime over the lentils and fold in cucumber.",
-    "Finish with seeds right before serving."
-   ],
-   "swap": "Use drained white beans instead of lentils.",
-   "tip": "Add lime juice in two rounds, tasting between additions. Pack any remaining lime separately to brighten the salad at lunch."
-  },
-  {
-   "name": "Tuna & white rice salad",
-   "t": 1,
-   "img": 28,
-   "method": "toss",
-   "ids": [
+    20,
+    9,
     13,
-    22,
-    5
+    54,
+    55
+   ],
+   "img": 83,
+   "method": "wrap",
+   "timing": [
+    5,
+    0,
+    0,
+    ""
    ],
    "steps": [
-    "Use a newly opened pouch labeled ready to eat without heating. If the package requires cooking, follow its directions and cool promptly before assembling.",
-    "Wash the cucumber. Cut it lengthwise and scrape out any especially watery seeds.",
-    "Spread the rice across a shallow bowl. Gently lift and separate packed sections with a fork instead of pressing down.",
-    "Drain tuna and flake it into large pieces.",
-    "Quarter cucumber lengthwise, then slice thinly.",
-    "Fold cucumber into rice and scatter tuna on top."
+    "Wash and thoroughly dry romaine leaves.",
+    "Remove the thickest ribs and cut the leaves into thin ribbons.",
+    "Slice cooked chicken across the grain into bite-size strips.",
+    "Toss chicken with half the dressing. Fold in lettuce, Parmesan and the remaining dressing to taste.",
+    "Arrange in a strip across the lower third of the tortilla, leaving both ends clear.",
+    "Fold the sides in, roll away from you and cut diagonally."
    ],
-   "swap": "Use drained canned salmon instead of tuna.",
-   "tip": "If making this ahead, keep the cucumber in a separate container. Fold it in at the last minute so the rice stays fluffy."
+   "tip": "For a packed lunch, keep dressing separate until assembly.",
+   "swap": "Use a whole wheat pita instead of the tortilla."
   },
   {
-   "name": "Chickpea carrot slaw",
+   "name": "Open-faced turkey melt",
    "t": 1,
-   "img": 29,
-   "method": "toss",
    "ids": [
-    10,
-    7,
-    28
+    21,
+    14,
+    17
+   ],
+   "img": 100,
+   "method": "melt",
+   "timing": [
+    3,
+    6,
+    4,
+    "Stovetop"
    ],
    "steps": [
-    "Place a damp towel under the grater to prevent slipping. Trim the carrot and leave the wide end as a handle.",
-    "Rinse chickpeas, drain and crush a third with a fork.",
-    "Use the back of a fork to spread the crushed chickpeas into a thin paste. A teaspoon of water helps if they seem chalky.",
-    "Scrub carrot and grate into long strands.",
-    "Toss the carrot with crushed and whole chickpeas.",
-    "Scatter seeds on top for crunch."
+    "Split turkey and shredded cheddar into two equal portions.",
+    "Toast both bread slices on one side in a dry skillet over medium-low heat.",
+    "Flip the bread and layer turkey on the toasted sides.",
+    "Sprinkle cheddar over the turkey, keeping it inside the crust.",
+    "Cover and cook on low for 2–3 minutes until the cheese melts and the base turns golden.",
+    "Slide onto a plate and cool briefly before cutting in half."
    ],
-   "swap": "Try drained white beans instead of chickpeas.",
-   "tip": "Lift the carrot strands from the bottom as you toss. Scatter the seeds just before eating so they stay crisp."
+   "tip": "Fold the turkey loosely so the cheese settles into the folds.",
+   "swap": "Use shredded cooked chicken instead of turkey."
+  },
+  {
+   "name": "PB&J with apple slices",
+   "t": 1,
+   "ids": [
+    21,
+    27,
+    56,
+    2
+   ],
+   "img": 85,
+   "method": "slices",
+   "timing": [
+    5,
+    0,
+    0,
+    ""
+   ],
+   "steps": [
+    "Wash the apple and quarter it on a stable board.",
+    "Cut away the core. Slice each quarter thinly for the side.",
+    "Stir the peanut butter until smooth and divide it between both bread slices.",
+    "Spread a thin layer over each slice to help keep jam from soaking into the bread.",
+    "Spoon jam onto one half and spread almost to the edges.",
+    "Close gently, halve with a serrated knife and serve with the apple."
+   ],
+   "tip": "Leave a narrow border around the jam to keep it from squeezing out.",
+   "swap": "Try sunflower seed butter instead of peanut butter."
   },
   {
    "name": "Spinach chicken salad",
@@ -1173,110 +1391,147 @@
    "tip": "If packing for class, keep the chicken chilled and cut the apple as close to serving as possible. Toss the components together just before eating."
   },
   {
-   "name": "Tomato tofu salad",
+   "name": "Caprese pasta salad",
    "t": 1,
-   "img": 31,
-   "method": "toss",
    "ids": [
-    12,
+    23,
     4,
-    5,
+    47,
+    57,
     37
    ],
-   "steps": [
-    "Use firm ready-to-eat tofu. Drain it on a clean towel while you rinse the cucumber and tomato.",
-    "Turn the tofu over and pat the top dry. Press gently to avoid splitting the block.",
-    "Cut tofu into slabs first, stack two slabs at a time and slice into strips before cutting across into cubes.",
-    "Dice cucumber and tomato to a similar size.",
-    "Toss vegetables with olive oil to coat.",
-    "Fold tofu in gently to avoid breaking the cubes."
+   "img": 86,
+   "method": "salad",
+   "timing": [
+    5,
+    12,
+    2,
+    "Stovetop"
    ],
-   "swap": "Use drained chickpeas instead of tofu.",
-   "tip": "Use a wide spoon to lift vegetables over the tofu instead of stirring vigorously. Serve promptly before tomato juices dilute the oil."
+   "steps": [
+    "Bring a pot of water to a rolling boil. Cook penne according to the box, stirring during the first minute.",
+    "Rinse the tomato and basil. Cut the tomato into small cubes and save its juices.",
+    "Drain mozzarella and cut into bite-size pieces.",
+    "Drain the tender penne, rinse briefly under cold water and shake off excess moisture.",
+    "Toss pasta with olive oil, tomato and its juices until evenly glossy.",
+    "Fold in mozzarella and tear basil leaves over the top just before serving."
+   ],
+   "tip": "Dry the pasta well so the dressing clings. Keep refrigerated and serve cold.",
+   "swap": "Use cherry tomatoes in place of the large tomato."
   },
   {
-   "name": "Corn & bean salad",
+   "name": "Grilled cheese & tomato soup",
    "t": 1,
-   "img": 32,
-   "method": "toss",
    "ids": [
+    21,
+    17,
+    71,
+    37
+   ],
+   "img": 98,
+   "method": "soup",
+   "timing": [
+    3,
+    9,
+    6,
+    "Stovetop"
+   ],
+   "steps": [
+    "Shred cheddar and spread evenly between two bread slices.",
+    "Brush the outside of the sandwich lightly with olive oil.",
+    "Warm the ready-to-serve soup in a small saucepan according to its label, stirring often.",
+    "Meanwhile, place the sandwich in a skillet over medium-low heat for 3–4 minutes.",
+    "Flip when golden and cook another 2–3 minutes until the cheese melts.",
+    "Cut the sandwich diagonally and serve with the hot soup for dipping."
+   ],
+   "tip": "Cover the skillet briefly if the bread is crisp before the cheese melts.",
+   "swap": "Try mozzarella instead of cheddar."
+  },
+  {
+   "name": "Avocado burrito bowl",
+   "t": 1,
+   "ids": [
+    22,
     11,
     30,
-    8
-   ],
-   "steps": [
-    "Set out a wide bowl and a small strainer to catch lime seeds. Rinse the lime under running water.",
-    "Rinse beans and drain corn thoroughly.",
-    "Dry the corn and beans well. Water left on them dilutes the lime and settles at the bottom of the bowl.",
-    "Roll the lime against the counter to release the juice.",
-    "Squeeze lime into a bowl, removing seeds.",
-    "Fold in corn and beans and toss until glossy."
-   ],
-   "swap": "Use pinto beans instead of black beans.",
-   "tip": "Let the salad stand for 2 minutes and toss again so the lime juice coats the beans. Taste before adding the last squeeze."
-  },
-  {
-   "name": "Sunny chickpea bowl",
-   "t": 1,
-   "img": 33,
-   "method": "toss",
-   "ids": [
-    10,
-    28,
-    8
-   ],
-   "steps": [
-    "Reserve a small amount of the liquid from the chickpea can before rinsing the beans. It can loosen a dry dressing.",
-    "Rinse and drain chickpeas.",
-    "Halve the washed lime and squeeze through a small strainer into a cup so you can add the juice gradually.",
-    "Mash a quarter of them with squeezed lime juice.",
-    "Stir in the whole chickpeas to coat them in the lime mixture.",
-    "Top with seeds just before eating."
-   ],
-   "swap": "Try drained white beans instead of chickpeas.",
-   "tip": "If the coating feels pasty, stir in a teaspoon of reserved liquid at a time. Finish with the seeds after the texture is right."
-  },
-  {
-   "name": "Lentil corn salad",
-   "t": 1,
-   "img": 34,
-   "method": "toss",
-   "ids": [
-    15,
-    30,
+    3,
     32
    ],
-   "steps": [
-    "Use a fine strainer for the lentils and a shallow bowl for mixing. Drain any loose liquid from the salsa.",
-    "Drain lentils gently and drain corn separately.",
-    "Shake the corn dry and spread it on a clean towel if it still looks wet. Let the lentils drain without squeezing them.",
-    "Spoon salsa into a wide bowl and break up large chunks.",
-    "Stir in corn first, then fold in lentils.",
-    "Divide into shallow bowls, spooning salsa from the bottom over each serving."
+   "img": 87,
+   "method": "bowl",
+   "timing": [
+    5,
+    0,
+    0,
+    ""
    ],
-   "swap": "Use drained white beans instead of lentils.",
-   "tip": "Use a broad spoon to scoop from the bottom, turning just until evenly coated. Stop before the lentils start to break down."
+   "steps": [
+    "Use a rice pouch explicitly labeled ready to eat cold. Fluff with a fork.",
+    "Rinse the beans and drain the corn separately.",
+    "Spread rice across the bottom of a bowl and spoon beans and corn over the top.",
+    "Halve the avocado, remove the pit with a spoon and scoop out the flesh.",
+    "Cut into bite-size pieces and lay across the beans.",
+    "Finish with salsa and fold together just before eating."
+   ],
+   "tip": "Keep avocado whole until lunch to prevent browning.",
+   "swap": "Use kidney beans instead of black beans."
   },
   {
-   "name": "Chickpea raisin salad",
+   "name": "Turkey & cheddar lunch box",
    "t": 1,
-   "img": 35,
-   "method": "toss",
    "ids": [
-    10,
-    31,
-    28
+    14,
+    17,
+    58,
+    2
+   ],
+   "img": 88,
+   "method": "box",
+   "timing": [
+    5,
+    0,
+    0,
+    ""
    ],
    "steps": [
-    "Use a shallow bowl and a fork. Separate any raisins stuck together before chopping.",
-    "Rinse chickpeas and pat dry.",
-    "If the raisins are very dry, soak them in warm water for 5 minutes, then drain and pat dry before chopping.",
-    "Chop raisins roughly to spread their sweetness through the salad.",
-    "Crush a handful of chickpeas and mix with raisins.",
-    "Fold in remaining chickpeas and sprinkle with seeds."
+    "Set out a divided container and a small dry bag for crackers.",
+    "Slice cheddar into thin pieces that fit on the crackers.",
+    "Fold each turkey slice into quarters or roll it tightly.",
+    "Wash the apple, remove the core and cut into wedges.",
+    "Pack turkey and cheese together, keeping the apple in a separate compartment.",
+    "Keep chilled and build small cracker sandwiches as you eat."
    ],
-   "swap": "Try drained white beans instead of chickpeas.",
-   "tip": "Break apart any clumps of the mashed mixture with the fork. Add seeds at the end for a contrast with the chewy fruit."
+   "tip": "Use an ice pack for the turkey and cheese when taking lunch to class.",
+   "swap": "Use sliced cooked chicken instead of turkey."
+  },
+  {
+   "name": "Hummus & pita lunch plate",
+   "t": 1,
+   "ids": [
+    41,
+    59,
+    5,
+    7,
+    4
+   ],
+   "img": 89,
+   "method": "plate",
+   "timing": [
+    5,
+    0,
+    0,
+    ""
+   ],
+   "steps": [
+    "Wash and dry the cucumber, carrot and tomato.",
+    "Trim the carrot and cut lengthwise into thin dipping sticks.",
+    "Slice cucumber into thick rounds and cut tomato into wedges.",
+    "Cut pita into eight triangles and separate the layers if desired.",
+    "Spoon hummus into a small bowl, making a shallow swirl with the back of a spoon.",
+    "Arrange the vegetables and pita around the hummus. Keep bread separate when packing."
+   ],
+   "tip": "Use a lidded cup for the hummus to keep the pita dry.",
+   "swap": "Swap carrot sticks for bell pepper strips."
   },
   {
    "name": "Turkey club",
@@ -1343,26 +1598,32 @@
    "tip": "The mixture should spread without tearing the bread. If too stiff, add a teaspoon of water and mash again before assembling."
   },
   {
-   "name": "Tuna tomato sandwich",
+   "name": "Classic BLT",
    "t": 1,
-   "img": 39,
-   "method": "stack",
    "ids": [
     21,
+    72,
     13,
-    4,
-    6
+    4
+   ],
+   "img": 101,
+   "method": "BLT",
+   "timing": [
+    5,
+    0,
+    0,
+    ""
    ],
    "steps": [
-    "Set out a fine strainer and a dry cutting board. Wash and dry the spinach and tomato.",
-    "Tip the tuna into the strainer and let it drain while you prepare the bread.",
-    "Use a fork to press out excess liquid from the tuna. Keep the flakes small enough to form an even layer on the bread.",
-    "Slice tomato and blot excess juice.",
-    "Line bread with spinach, then layer tuna and tomato.",
-    "Close and slice carefully so the filling stays in place."
+    "Use bacon labeled fully cooked and ready to eat. Separate the slices.",
+    "Wash lettuce and tomato and dry them thoroughly.",
+    "Slice the tomato into thin rounds and blot the cut sides.",
+    "Place lettuce on each slice of bread to keep moisture away from the crumb.",
+    "Layer tomato and bacon between the leaves, breaking the strips to fit.",
+    "Close, press gently and cut diagonally with a serrated knife."
    ],
-   "swap": "Use drained canned salmon instead of tuna.",
-   "tip": "If the sandwich is traveling, keep the tomato slices separate until you eat. Pack the tuna sandwich chilled."
+   "tip": "Pack the tomato separately if the sandwich will sit until lunch.",
+   "swap": "Use ready-to-eat turkey bacon instead of pork bacon."
   },
   {
    "name": "Teriyaki chicken rice",
@@ -1391,30 +1652,37 @@
    "tip": "Move the food from the edges to the middle between heating intervals. If the rice seems dry, sprinkle it with a teaspoon of water and cover loosely again."
   },
   {
-   "name": "Tamari tofu rice",
+   "name": "Buffalo chicken rice bowl",
    "t": 2,
-   "img": 41,
-   "method": "heat",
    "ids": [
+    9,
     22,
-    12,
-    26,
-    33
+    60,
+    17,
+    61
+   ],
+   "img": 90,
+   "method": "bowl",
+   "timing": [
+    4,
+    4,
+    1,
+    "Microwave"
    ],
    "steps": [
-    "Drain the ready-to-eat tofu and wrap it in a clean towel while you open the rice. Use a wide microwave-safe bowl.",
-    "Open the rice and loosen any clumps with a fork. Pour off any liquid released by the tofu.",
-    "Cut the tofu into half-inch cubes. Keeping them similar in size helps them warm through at the same rate.",
-    "Cook the frozen vegetables in a vented microwave-safe dish according to the package. Drain excess water carefully.",
-    "Drizzle tamari over the rice. Fold in the tofu and mixed vegetables gently.",
-    "Cover loosely and microwave in 1-minute intervals, stirring between rounds until 165°F throughout. Rest 1 minute before uncovering."
+    "Shred fully cooked chicken into short strands.",
+    "Toss with half the buffalo sauce in a microwave-safe bowl.",
+    "Break up the rice with a fork and add it beside the chicken with a spoonful of water.",
+    "Cover loosely and microwave in 1-minute bursts, stirring until 165°F throughout.",
+    "Scatter cheddar over the hot chicken. Cover for 30 seconds to soften.",
+    "Drizzle with ranch and add the remaining buffalo sauce to taste."
    ],
-   "swap": "Use drained chickpeas instead of tofu.",
+   "tip": "Pack ranch separately and drizzle after reheating.",
+   "swap": "Use salsa instead of buffalo sauce for a milder bowl.",
    "drinks": [
     "Cucumber water",
     "Ginger iced tea"
-   ],
-   "tip": "Taste before adding the last of the tamari, which can be salty. Lift the rice from underneath to avoid crushing the tofu when stirring."
+   ]
   },
   {
    "name": "Chicken broccoli melt",
@@ -1469,30 +1737,36 @@
    "tip": "Stir from the bottom before serving. If the sauce has thickened during heating, loosen each portion with a teaspoon of warm water."
   },
   {
-   "name": "Teriyaki tofu bowl",
+   "name": "Broccoli cheddar baked potato",
    "t": 2,
-   "img": 44,
-   "method": "heat",
    "ids": [
-    22,
-    12,
+    39,
     25,
-    36
+    17,
+    16
+   ],
+   "img": 91,
+   "method": "potato",
+   "timing": [
+    4,
+    12,
+    2,
+    "Microwave"
    ],
    "steps": [
-    "Use firm ready-to-eat tofu and a shallow microwave-safe dish. Keep a clean towel handy to catch excess moisture.",
-    "Drain and cube tofu. Coat cubes with teriyaki sauce.",
-    "Let the cubes sit in the sauce while the broccoli cooks. Turn them once to coat all sides without breaking them.",
-    "Cook the frozen vegetables in a vented microwave-safe dish according to the package. Drain excess water carefully.",
-    "Spread rice in the dish and nestle the glazed tofu between broccoli florets.",
-    "Cover loosely and microwave in 1-minute intervals, stirring between rounds until 165°F throughout. Rest 1 minute before uncovering."
+    "Scrub the potato and pierce it several times. Set on a microwave-safe plate without foil.",
+    "Microwave on high for 5–8 minutes, turning halfway, until a fork easily reaches the center.",
+    "Let it rest while you cook frozen broccoli according to its package.",
+    "Drain the broccoli, chop large pieces and carefully split the potato away from the steam.",
+    "Fluff the center and add broccoli and shredded cheddar. Microwave in 20-second bursts until melted.",
+    "Top with a spoonful of yogurt and serve extra yogurt alongside."
    ],
-   "swap": "Use drained chickpeas instead of tofu.",
+   "tip": "Resting the potato helps the middle finish softening without drying out the skin.",
+   "swap": "Use mozzarella in place of cheddar.",
    "drinks": [
     "Orange seltzer",
     "Iced jasmine tea"
-   ],
-   "tip": "Fold the broccoli through the rice after heating so it picks up the sauce. Check a few of the larger tofu cubes for cold centers."
+   ]
   },
   {
    "name": "Black bean taco bowl",
@@ -1574,30 +1848,36 @@
    "tip": "Scoop the beans from the bottom as you toss. For packed lunches, keep the dressing separate and combine when ready to eat."
   },
   {
-   "name": "Corn & seed bowl",
+   "name": "Crispy cheese quesadilla & beans",
    "t": 2,
-   "img": 48,
-   "method": "toss",
    "ids": [
+    20,
+    17,
     11,
-    30,
-    28,
     32
    ],
-   "steps": [
-    "Use a wide bowl and a fork for the bean dressing. Set aside the sunflower seeds so they stay dry.",
-    "Drain corn, then rinse beans and pat dry.",
-    "Separate the corn kernels with your fingers. Remove excess moisture with a towel before mixing with salsa.",
-    "Mash a spoonful of beans with salsa to thicken it.",
-    "Toss whole beans and corn in the salsa mixture.",
-    "Sprinkle sunflower seeds on top just before eating."
+   "img": 92,
+   "method": "beans",
+   "timing": [
+    4,
+    7,
+    5,
+    "Stovetop"
    ],
-   "swap": "Use pinto beans instead of black beans.",
+   "steps": [
+    "Drain and rinse the beans. Mash a few with a spoonful of salsa.",
+    "Warm the beans in a skillet with a splash of water for 2–3 minutes and transfer to a bowl.",
+    "Wipe the pan clean. Scatter cheddar over half the tortilla and fold closed.",
+    "Toast over medium-low heat until the bottom is golden, about 2 minutes.",
+    "Flip with a wide spatula and cook until melted and crisp on both sides.",
+    "Rest briefly before cutting into triangles. Serve with warm beans and salsa."
+   ],
+   "tip": "If the tortilla browns too fast, turn down the heat and cover for 30 seconds.",
+   "swap": "Try corn tortillas instead of wheat.",
    "drinks": [
     "Lime seltzer",
     "Iced peppermint tea"
-   ],
-   "tip": "If the dressing forms clumps, loosen with a little juice from the salsa. Scatter the seeds across the whole surface for crunch in each bite."
+   ]
   },
   {
    "name": "Lime bean rice",
@@ -1678,30 +1958,36 @@
    "tip": "For an even coating, turn the pasta through the sauce with a broad spoon. Stop adding water when the marinara clings to the ridges."
   },
   {
-   "name": "Lentil bolognese",
+   "name": "Penne with beef & tomato sauce",
    "t": 2,
-   "img": 52,
-   "method": "pasta",
    "ids": [
     23,
+    15,
     34,
-    15
+    48
+   ],
+   "img": 93,
+   "method": "sauce",
+   "timing": [
+    4,
+    15,
+    4,
+    "Stovetop"
    ],
    "steps": [
-    "Use a pot with room to stir and a fine strainer for the lentils. Reserve a heatproof cup for pasta water.",
-    "Bring a pot of water to a rolling boil. Cook penne according to the box until tender with a slight bite.",
-    "Stir the penne as it returns to a boil. Test one tube near the end of the package time and drain when the center has a slight bite.",
-    "Drain and rinse lentils. Mash half to give the sauce body.",
-    "Reserve a little cooking water, drain the pasta and return it to the pot.",
-    "Stir lentils and marinara into the drained penne and add a splash of pasta water.",
-    "Heat over medium-low, stirring until the mixture reaches 165°F. Add pasta water a spoonful at a time if too thick."
+    "Bring a pot of water to a boil and cook penne following the package time.",
+    "Break fully cooked ground beef into small crumbles while pasta cooks.",
+    "Reserve some cooking water and drain the pasta when tender with a slight bite.",
+    "In the same pot combine beef, marinara and garlic powder over medium-low heat.",
+    "Stir frequently until the sauce and meat reach 165°F throughout.",
+    "Return penne to the pot and toss, loosening the sauce with a little pasta water if needed."
    ],
-   "swap": "Use drained white beans instead of lentils.",
+   "tip": "Use fully cooked beef crumbles to keep this a one-pot recipe.",
+   "swap": "Swap beef for shredded cooked chicken.",
    "drinks": [
     "Lemon seltzer",
     "Mint iced tea"
-   ],
-   "tip": "If the lentil sauce looks soupy, let it bubble gently uncovered for a minute. If it is too thick, stir in reserved water one spoonful at a time."
+   ]
   },
   {
    "name": "Spinach cheddar penne",
@@ -1758,57 +2044,69 @@
    "tip": "If the sauce becomes too thick as the chickpeas absorb moisture, stir in the reserved water gradually until the sauce moves freely."
   },
   {
-   "name": "Tomato tuna pasta",
+   "name": "Penne & meatballs",
    "t": 2,
-   "img": 55,
-   "method": "pasta",
    "ids": [
     23,
+    73,
     34,
-    13
+    47
+   ],
+   "img": 102,
+   "method": "meatballs",
+   "timing": [
+    4,
+    20,
+    5,
+    "Stovetop"
    ],
    "steps": [
-    "Set a fine strainer over a bowl for the tuna and keep a separate cup ready for pasta water.",
-    "Bring a pot of water to a rolling boil. Cook penne according to the box until tender with a slight bite.",
-    "Stir the penne to separate the tubes. Check for a tender exterior and a slight bite in the middle before draining.",
-    "Drain tuna thoroughly and separate into large flakes.",
-    "Reserve a little cooking water, drain the pasta and return it to the pot.",
-    "Coat penne with marinara and fold in tuna gently to keep the pieces intact.",
-    "Heat over medium-low, stirring until the mixture reaches 165°F. Add pasta water a spoonful at a time if too thick."
+    "Use refrigerated fully cooked meatballs. Check the package for heating instructions.",
+    "Cook penne in boiling water according to the box. Reserve a little cooking water and drain.",
+    "Warm marinara in the same pot over medium-low heat and add the meatballs.",
+    "Cover and simmer according to the package, turning occasionally until the centers reach 165°F.",
+    "Return pasta to the pot. Stir in a little reserved water if the sauce is thick.",
+    "Tear mozzarella over the pasta and cover briefly off heat until melted."
    ],
-   "swap": "Use drained canned salmon instead of tuna.",
+   "tip": "Check the largest meatball with a food thermometer before adding pasta.",
+   "swap": "Use fully cooked ground beef crumbles instead of meatballs.",
    "drinks": [
     "Ginger seltzer",
     "Jasmine iced tea"
-   ],
-   "tip": "Use a broad spoon to lift the penne through the sauce. Stop stirring once the tuna is hot to keep the larger flakes intact."
+   ]
   },
   {
-   "name": "Tamari tofu stir-fry",
+   "name": "Skillet chicken fajitas",
    "t": 2,
-   "img": 56,
-   "method": "pan",
    "ids": [
-    26,
-    37,
-    12,
-    33,
-    22
+    9,
+    62,
+    20,
+    63,
+    37
+   ],
+   "img": 94,
+   "method": "fajitas",
+   "timing": [
+    5,
+    9,
+    8,
+    "Stovetop"
    ],
    "steps": [
-    "Use a wide skillet with a flat bottom. Have the tamari measured and the rice open before heating the oil.",
-    "Pat the tofu dry. Loosen clumps of rice with a fork so the grains can fry evenly.",
-    "Cut the dry tofu into half-inch pieces. Keep them on a towel until they go into the pan so the surfaces can brown.",
-    "Heat oil in a wide skillet over medium heat. Cook frozen vegetables as directed on the package, stirring until excess moisture evaporates.",
-    "Push vegetables aside. Brown tofu in the center for 2 minutes, then stir in rice and tamari.",
-    "Stir until heated through to 165°F. If the sauce sticks, loosen with a spoonful of water and scrape up the browned bits."
+    "Wash the pepper, remove seeds and cut into thin strips.",
+    "Slice fully cooked chicken into strips of similar width.",
+    "Warm the tortilla in a dry skillet and set aside under a clean towel.",
+    "Add oil and peppers. Cook over medium-high heat for 4–5 minutes, stirring until lightly browned.",
+    "Add chicken, taco seasoning and a splash of water. Stir until coated and 165°F throughout.",
+    "Spoon into the warm tortilla, fold up the bottom and tuck the sides around the filling."
    ],
-   "swap": "Use drained chickpeas instead of tofu.",
+   "tip": "Cook in batches if peppers crowd the pan and start steaming.",
+   "swap": "Use corn tortillas instead of wheat.",
    "drinks": [
     "Pineapple water",
     "Ginger iced tea"
-   ],
-   "tip": "Let the tofu stay still long enough to form a golden edge before turning. If the skillet is crowded, brown it in two batches."
+   ]
   },
   {
    "name": "Chicken veggie skillet",
@@ -1837,56 +2135,69 @@
    "tip": "The sauce should lightly coat the vegetables. If it starts turning dark at the pan edges, reduce the heat and stir in a spoonful of water."
   },
   {
-   "name": "Peanut tofu skillet",
+   "name": "Stovetop mac & cheese",
    "t": 2,
-   "img": 58,
-   "method": "pan",
    "ids": [
-    26,
-    37,
-    12,
-    27
+    64,
+    17,
+    65,
+    48
+   ],
+   "img": 95,
+   "method": "cheese",
+   "timing": [
+    4,
+    13,
+    5,
+    "Stovetop"
    ],
    "steps": [
-    "Use firm tofu and pat it dry before cutting. Place the sauce cup next to the stove so it is ready when the vegetables finish.",
-    "Cube tofu and whisk peanut butter with warm water until it pours in a ribbon.",
-    "Whisk the peanut butter until smooth. A spoon drawn through the sauce should leave a trail that closes slowly.",
-    "Heat oil in a wide skillet over medium heat. Cook frozen vegetables as directed on the package, stirring until excess moisture evaporates.",
-    "Brown tofu beside the vegetables for 2 minutes. Lower heat before stirring in peanut sauce.",
-    "Stir until heated through to 165°F. If the sauce sticks, loosen with a spoonful of water and scrape up the browned bits."
+    "Bring a pot of water to a boil and cook macaroni according to the box.",
+    "Finely grate the cheddar while the pasta cooks.",
+    "Reserve a little pasta water, then drain the elbows when just tender.",
+    "Warm milk and garlic powder in the empty pot over low heat until steaming. Do not boil.",
+    "Return the macaroni and stir until the milk begins to cling. Remove from heat.",
+    "Add cheese in small handfuls, stirring until smooth. Let stand 2 minutes to thicken."
    ],
-   "swap": "Use drained chickpeas instead of tofu.",
+   "tip": "If the sauce tightens too much, stir in hot pasta water one teaspoon at a time.",
+   "swap": "Use penne instead of elbows.",
    "drinks": [
     "Lime seltzer",
     "Peach iced tea"
-   ],
-   "tip": "Keep the heat low after adding the peanut mixture. Stir along the bottom of the skillet to prevent the sauce catching or separating."
+   ]
   },
   {
-   "name": "Teriyaki chickpea stir-fry",
+   "name": "Two-bean chili",
    "t": 2,
-   "img": 59,
-   "method": "pan",
    "ids": [
-    26,
-    37,
-    10,
-    36
+    11,
+    66,
+    67,
+    30,
+    63
+   ],
+   "img": 96,
+   "method": "chili",
+   "timing": [
+    5,
+    15,
+    4,
+    "Stovetop"
    ],
    "steps": [
-    "Use a wide skillet and have the teriyaki measured separately. Keep the beans away from hot oil until dry.",
-    "Drain and rinse the chickpeas. Shake the strainer to remove as much liquid as possible.",
-    "Roll chickpeas gently in a towel to remove droplets. Discard any loose skins that come away easily.",
-    "Heat oil in a wide skillet over medium heat. Cook frozen vegetables as directed on the package, stirring until excess moisture evaporates.",
-    "Stir chickpeas into the vegetables and cook for 2 minutes. Add teriyaki in the last minute to avoid scorching.",
-    "Stir until heated through to 165°F. If the sauce sticks, loosen with a spoonful of water and scrape up the browned bits."
+    "Drain and rinse both kinds of beans. Drain the corn separately.",
+    "Pour diced tomatoes with their juices into a saucepan and stir in taco seasoning.",
+    "Add beans and corn with a splash of water. Bring to a gentle bubble over medium heat.",
+    "Reduce heat and simmer uncovered for 10–12 minutes, stirring along the bottom.",
+    "Mash a few beans against the side of the pot to thicken the broth.",
+    "Simmer another minute and divide into bowls while hot."
    ],
-   "swap": "Try drained white beans instead of chickpeas.",
+   "tip": "Add water a tablespoon at a time if the chili starts sticking.",
+   "swap": "Use chickpeas instead of kidney beans.",
    "drinks": [
     "Iced jasmine tea",
     "Cucumber water"
-   ],
-   "tip": "Watch the sauce in the final minute. As soon as it looks glossy and coats the chickpeas, check the temperature and take the skillet off the heat when ready."
+   ]
   },
   {
    "t": 1,
@@ -1931,7 +2242,7 @@
     "Split the potato carefully. Fluff the inside with a fork and add the beans.",
     "Scatter cheddar over the top and microwave 20–30 seconds to melt."
    ],
-   "swap": "Swap beans for drained lentils.",
+   "swap": "Swap black beans for chili beans.",
    "source": false,
    "tip": "Squeeze the ends of the potato gently to open the center. Spoon any filling that does not fit around the base and serve while the cheese is soft."
   },
@@ -1960,28 +2271,32 @@
    "tip": "Alternate turkey folds and tomato slices so both halves have some of each. Wrap the bottom half in parchment to catch loose pieces."
   },
   {
+   "name": "Garlic & olive oil spaghetti",
    "t": 1,
-   "name": "Cold peanut penne salad",
-   "img": 63,
-   "method": "noodle",
    "ids": [
-    23,
-    27,
-    33,
-    7,
-    8
+    68,
+    37,
+    69,
+    70
+   ],
+   "img": 97,
+   "method": "spaghetti, broken into short pieces",
+   "timing": [
+    5,
+    13,
+    4,
+    "Stovetop"
    ],
    "steps": [
-    "Use a large pasta pot, a colander and a mixing bowl wide enough to toss the penne. Wash the lime before squeezing.",
-    "Boil penne according to the package. Drain, rinse under cold running water and shake dry.",
-    "Shake the colander until no water is pooling inside the pasta tubes. Excess rinse water can make the dressing slide off.",
-    "Whisk peanut butter with tamari and squeezed lime. Loosen with a spoonful of water until pourable.",
-    "Grate the carrot on the large holes of a grater.",
-    "Toss penne with the sauce, then fold in carrot for crunch. Serve chilled."
+    "Cook spaghetti in boiling water according to package directions, stirring to separate strands.",
+    "Peel garlic and cut into very thin slices while the pasta cooks.",
+    "Save a cup of cooking water before draining the spaghetti.",
+    "In the empty pot, warm garlic in olive oil over low heat until pale gold, about 1 minute.",
+    "Remove from heat and add pepper flakes to taste. Return spaghetti to the pot.",
+    "Toss vigorously with a small splash of pasta water until glossy. Add more by the spoonful if dry."
    ],
-   "swap": "Use sunflower seed butter instead of peanut butter.",
-   "source": false,
-   "tip": "If the sauce tightens as it chills, stir in a teaspoon of water just before serving. Reserve a few carrot shreds to scatter on top."
+   "tip": "Remove garlic from the heat before it turns brown to avoid bitterness.",
+   "swap": "Use penne in place of spaghetti."
   },
   {
    "t": 1,
@@ -2026,7 +2341,7 @@
     "Add remaining oil. Cook frozen vegetables according to package instructions, letting excess moisture evaporate.",
     "Add rice and tamari. Stir over medium-high heat for 3 minutes, then fold eggs back in and heat to 165°F."
    ],
-   "swap": "Use crumbled ready-to-eat tofu instead of eggs.",
+   "swap": "Try cooked chicken instead of eggs.",
    "source": false,
    "drinks": [
     "Mint iced tea",
@@ -2054,7 +2369,7 @@
     "Add coconut milk and chickpeas, including any mashed beans. Simmer gently for 6 minutes, stirring occasionally.",
     "Fold in rice and spinach. Stir until wilted and heated to 165°F, adding water if the sauce thickens too much."
    ],
-   "swap": "Try canned lentils instead of chickpeas.",
+   "swap": "Try canned white beans instead of chickpeas.",
    "source": false,
    "drinks": [
     "Lime seltzer",

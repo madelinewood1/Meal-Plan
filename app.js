@@ -11,7 +11,7 @@ eggs:[3,5,5,'Stovetop'], soup:[5,10,4,'Stovetop'], noodle:[5,15,4,'Stovetop'],
 fried:[4,12,10,'Stovetop'], bake:[12,22,0,'Oven'], pizza:[7,13,0,'Oven'],
 layer:[4,0,0,''],stack:[5,0,0,''],wrap:[5,0,0,''],toss:[5,0,0,''],
 heat:[4,8,1,'Microwave'],pasta:[5,14,3,'Stovetop'],pan:[5,10,8,'Stovetop']}
-fetch('recipes.json?v=5').then(x=>x.json()).then(([foods,recipes])=>{
+fetch('recipes.json?v=6').then(x=>x.json()).then(([foods,recipes])=>{
  F=foods;R=recipes.map((r,id)=>{
  let [a,c,h,tool]=r.timing||methods[r.method],val=i=>sum(r.ids.map(j=>F[j][i]))
  return {...r,id,a,c,h,tool,total:a+c+(r.wait||0),cost:val(3),cal:val(4),protein:val(5),level:r.method=='pan'?1:0}
@@ -23,6 +23,13 @@ fetch('recipes.json?v=5').then(x=>x.json()).then(([foods,recipes])=>{
    if(s.plan.some(i=>retired.includes(i))){s.plan=[];s.ticks={};s.refreshPlan=true}
    s.libraryVersion=3;save()
  }
+ if(s.libraryVersion<6){
+   const changed=[11, 19, 27, 29, 31, 33, 34, 35, 41, 44, 48, 52, 56, 58, 59, 63, 32, 22, 28, 39, 55]
+   for(const id of [12,13,15])delete s.stock[id]
+   s.fav=s.fav.filter(i=>!changed.includes(i))
+   if(s.plan.some(i=>changed.includes(i))){s.plan=[];s.sweets={};s.ticks={};s.refreshPlan=true}
+   s.libraryVersion=6;save()
+ }
  go(0)
 }).catch(e=>{main.textContent='Could not load Campus Kitchen. Serve this folder over HTTP and refresh.';console.error(e)})
 function modal(html){pop.innerHTML=btn('×','pop.close()','close')+html;pop.querySelector('button').ariaLabel='Close';if(!pop.open)pop.showModal();pop.scrollTop=0}
@@ -30,6 +37,10 @@ function go(n){page=n;pop.close();filter=query='';draw();scrollTo(0,0)}
 function heart(id){return btn(s.fav.includes(id)?'♥':'♡',`favorite(${id})`, 'heart '+(s.fav.includes(id)?'saved':'')).replace('<button','<button aria-label="Toggle favorite" aria-pressed="'+s.fav.includes(id)+'"')}
 function favorite(id){s.fav=s.fav.includes(id)?s.fav.filter(x=>x!=id):[...s.fav,id];save();draw();if(pop.open)pop.querySelector('.heart').outerHTML=heart(id)}
 function dishImage(r,detail=false){
+ if(r.img>=99){
+ const i=r.img-99,y=detail?15:23
+ return `<span class="dish ${detail?'fullDish':''}" role="img" aria-label="${r.name}" style="background-image:url(photos/set-11.jpg);background-size:204% auto;background-position:${i%2?99:1}% ${i<2?y:100-y}%"></span>`
+ }
  const col=r.img%3,row=Math.floor(r.img/3)%3
  const pos=detail?[4.19,50,95.81]:[6.52,50,93.48]
  return `<span class="dish ${detail?'fullDish':''}" role="img" aria-label="${r.name}" style="background-image:url(photos/set-${Math.floor(r.img/9)}.jpg);background-position:${[0.6,50,99.4][col]}% ${pos[row]}%"></span>`
@@ -43,30 +54,30 @@ function draw(){
  if(!page){main.innerHTML=`<div class=hero><h1>Eat Better.<br>Spend Less.<br><i>Save Time.</i></h1><p>Personalized weekly meal planning designed for busy college students.</p>${btn('Plan My Week <span>→</span>','setup()','primary')}</div><section><div class=bar><h2>Quick Meals</h2>${btn('View all recipes →','go(4)','')}</div><div class="grid home">${join([1,20,40,26].map(i=>card(i)))}</div>${note}</section>`;return}
  main.innerHTML='<section><h2>'+tabs[page]+'</h2><div id=body></div>'+note+'</section>'
  let body=$('#body')
- if(page<=3&&!s.plan.length){body.innerHTML='<p>'+(s.refreshPlan?'Your old plan included retired oat breakfasts. Generate a fresh plan with your saved preferences.':'Start with your schedule, budget and favorite foods.')+'</p>'+btn('Plan My Week','setup()','primary');return}
+ if(page<=3&&!s.plan.length){body.innerHTML='<p>'+(s.refreshPlan?'Your old plan included meals that have been retired. Generate a fresh plan with your saved preferences.':'Start with your schedule, budget and favorite foods.')+'</p>'+btn('Plan My Week','setup()','primary');return}
  if(page===1)body.innerHTML=week()
  if(page===2)body.innerHTML=prepView()
  if(page===3)body.innerHTML=groceries()
  if(page===5)body.innerHTML=pantry()
  if(page===4||page===6){body.innerHTML=`<div class=bar><input type=search aria-label="Search recipes" placeholder="Search recipes or ingredients" value="${esc(query)}" oninput="query=this.value;library()"><select aria-label="Filter recipes" onchange="filter=this.value;library()">${options(['All recipes',...types,'Desserts','Quick Meals','Fits my preferences'],filter)}</select></div><div class=grid id=results></div>`;library()}
 }
-const note='<p><small>U.S. measures are approximate. Wash fresh produce before preparing. Use fully cooked meats. Measure meats and tofu diced, cheese shredded, canned foods drained and pasta dry. Prices, nutrition and times are estimates. Images are AI-generated serving suggestions. Check ingredient labels for allergens.</small></p>'
+const note='<p><small>U.S. measures are approximate. Wash fresh produce before preparing. Use fully cooked meats. Measure meats diced, cheese shredded, canned foods drained and pasta dry. Prices, nutrition and times are estimates. Images are AI-generated serving suggestions. Check ingredient labels for allergens.</small></p>'
 function library(){
  $('#results').innerHTML=join(R.filter(r=>(page==4||s.fav.includes(r.id))&&(r.name+' '+r.ids.map(j=>F[j][0]).join(' ')).toLowerCase().includes(query.toLowerCase())&&(!filter||filter=='All recipes'||filter==(types[r.t]||'Desserts')||filter=='Quick Meals'&&r.total<15||filter=='Fits my preferences'&&fits(r,s.p))).map(r=>card(r.id)))||'<p>No matches. Use the heart on a meal to save it to Favorites.</p>'
 }
 const safety='Refrigerate promptly in shallow containers at 40°F or below within 2 hours (1 hour above 90°F). Use cooked batches within 3 days. Freeze extra cooked portions promptly at 0°F. Thaw overnight in the fridge. Reheat leftovers to 165°F, stirring and checking with a thermometer.'
 function recipe(id,n=s.p.people){
  let r=R[id]
- const prep=r.storage|| (r.method==='blend'?'Chill the liquid and wash produce ahead. Keep the banana whole until blending. Blend fresh and drink immediately.':r.c&&id!==63?'Divide into single servings in shallow containers. Label with the cooking date. Reheat one portion at a time in a vented microwave-safe dish, checking every 30 seconds until 165°F throughout.': 'Prepare components up to a day ahead. Keep wet fillings separate from dry ingredients, refrigerate perishables and assemble just before serving. Avoid freezing assembled meals.')
+ const prep=r.storage|| (r.method==='blend'?'Chill the liquid and wash produce ahead. Keep the banana whole until blending. Blend fresh and drink immediately.':id===31?'Cool pasta promptly, refrigerate in a sealed container and add basil just before serving. Enjoy cold within one day. Avoid freezing the dressed salad.':r.c?'Divide into single servings in shallow containers. Label with the cooking date. Reheat one portion at a time in a vented microwave-safe dish, checking every 30 seconds until 165°F throughout.': 'Prepare components up to a day ahead. Keep wet fillings separate from dry ingredients, refrigerate perishables and assemble just before serving. Avoid freezing assembled meals.')
  const pairing=r.drinks?`<div class="box drinks"><h3>Drinks with dinner</h3><ul>${join(r.drinks.map(d=>'<li>'+d+'</li>'))}</ul><small>Optional, per person. Drinks are separate from grocery and nutrition totals. Check ingredients for allergens.</small></div>`:''
  
  modal(`<h2>${r.name}</h2>${dishImage(r,true)}<div class=row><label>Servings <input id=serv type=number min=1 max=210 value="${n}" oninput="scaleMeal(${id})"></label><div style="position:relative;width:60px;height:60px">${heart(id)}</div></div><p>${r.a} min prep · ${r.c} min cook · ${r.total} min total · ${r.wait?r.wait+' min chill · ':''}${id===78?'Freezer + ':''}${r.tool||'No cooking appliance'} · ${skills[r.level]}</p><p>${r.cal} kcal · ${r.protein} g protein · ${money(r.cost)} per serving</p><h3>Ingredients</h3><ul id=amount></ul><h3>Directions</h3><ol>${join(r.steps.map(step=>'<li>'+step+'</li>'))}</ol><aside class="cookTip"><strong>Kitchen tip</strong><br>${r.tip}</aside>${pairing}<h3>Prep & storage</h3><p>${prep}</p><p>${safety}</p><h3>Ingredient swap</h3><p>${r.swap} Recheck allergies and adjust shopping manually.</p>${r.source?'<p>Inspired by <a href="https://ohsweetbasil.com/easy-college-meals/" target="_blank" rel="noopener">Oh Sweet Basil’s easy college meals</a>.</p>':''}${note}`);scaleMeal(id)
 }
 // Approximate US teaspoons per serving, keyed by food ID. Scale before formatting.
 const volumes = {
-  1:19, 6:56, 9:34, 10:48, 11:45, 12:30, 13:32, 14:32, 15:39,
+  1:19, 6:56, 9:34, 10:48, 11:45, 12:30, 13:48, 14:32, 15:24,
   16:39, 17:12, 19:36, 22:45, 23:42, 25:32, 26:32, 27:6, 28:9,
-  29:40, 30:24, 31:9, 32:9, 33:2, 34:24, 35:0.375, 36:4, 37:2,38:24,42:24,43:1,44:48,45:24,46:6,47:24,48:0.5,49:3,50:24,51:24,52:6,53:3
+  29:40, 30:24, 31:9, 32:9, 33:2, 34:24, 35:0.375, 36:4, 37:2,38:24,42:24,43:1,44:48,45:24,46:6,47:24,48:0.5,49:3,50:24,51:24,52:6,53:3,54:6,55:6,56:3,59:16,60:3,61:3,63:1,64:36,65:24,66:24,67:24,68:48,70:0.25,71:48
 }
 function fraction(value) {
   const whole=Math.floor(value)
@@ -100,14 +111,14 @@ ${boxes('gear','Available appliances',appliances)}${boxes('prep','Preferred prep
 <div role=alert></div><button class=primary>Generate My Meal Plan</button></form>`)
 }
 const words=x=>(x||'').toLowerCase().split(',').map(x=>x.trim()).filter(Boolean)
-const groups={oat:[],oats:[],milk:[16,17,38,46,47],dairy:[16,17,38,46,47],soy:[12,29,33,36],wheat:[20,21,23,41,45],gluten:[20,21,23,41,45],egg:[18,19,21,23],fish:[13],peanut:[27],nut:[27,46],sesame:[36],shellfish:[],meat:[9,13,14],beans:[10,11],cheese:[17,38,46,47],berries:[1,50],lactose:[16,17,38,46,47]}
+const groups={oat:[],oats:[],milk:[16,17,38,46,47,54,55,61,65,71,73],dairy:[16,17,38,46,47,54,55,61,65,71,73],soy:[29,33,36,61],wheat:[12,20,21,23,41,45,58,64,68,71,73],gluten:[12,20,21,23,41,45,58,64,68,71,73],egg:[18,19,21,23,61,64,68,73],fish:[],beef:[15,73],pork:[72],chicken:[9],pasta:[23,64,68],lettuce:[13],peanut:[27],nut:[27,46],sesame:[36,59],shellfish:[],meat:[9,14,15,72,73],beans:[10,11,66],cheese:[17,38,46,47,55],berries:[1,50],lactose:[16,17,38,46,47,54,55,61,65,71,73]}
 function matches(x){let t=x.replace(/ies$/,'y').replace(/s$/,'');return groups[x]||groups[t]||F.flatMap(([n],j)=>n.toLowerCase().includes(t)&&t?[j]:[])}
 function fits(r,p){
  let d=x=>p.diet.includes(x),ban=[...words(p.allergy),...words(p.avoid)].flatMap(matches)
- if(d('Vegan')||d('Vegetarian'))ban.push(9,13,14)
- if(d('Vegan')||d('Dairy-free'))ban.push(16,17,38,46,47)
- if(d('Vegan'))ban.push(18,19)
- if(d('Gluten-free'))ban.push(20,21,23,41,45)
+ if(d('Vegan')||d('Vegetarian'))ban.push(9,14,15,72,73)
+ if(d('Vegan')||d('Dairy-free'))ban.push(16,17,38,46,47,54,55,61,65,71,73)
+ if(d('Vegan'))ban.push(18,19,12)
+ if(d('Gluten-free'))ban.push(12,20,21,23,41,45,58,64,68,71,73)
  return (r.id!==78||p.gear.includes('Freezer'))&&!r.ids.some(j=>ban.includes(j))&&(r.t===3||!d('High-protein')||r.protein>=20)&&(!r.tool||p.gear.includes(r.tool))&&skills.indexOf(p.skill)>=r.level&&(!r.ids.some(j=>[25,26].includes(j))||p.gear.includes('Freezer'))
 }
 function age(j){let d=s.stock[j];return d?Math.round((Date.parse(d)-Date.parse(new Date().toLocaleDateString('sv-SE')))/86400000):Infinity}
@@ -116,7 +127,7 @@ const cost=(r,p)=>sum(r.ids.map(j=>owned(j,p)?0:F[j][3]))*p.people,finish=r=>r.c
 function schedule(plan=s.plan,p=s.p){
  let batches=[],ahead=new Set(),daily=Array(p.count).fill(0),active=0,wait=0,reheat=0,saved=0
  plan.forEach((id,k)=>{
- let r=R[id],day=Math.floor(k/3),f=finish(r),eligible=id!==63&&r.method!=="blend"&&p.gear.includes('Refrigerator')&&(!r.c||p.gear.includes('Microwave'))&&r.total>f
+ let r=R[id],day=Math.floor(k/3),f=finish(r),eligible=![31,28,32,48].includes(id)&&r.method!=="blend"&&p.gear.includes('Refrigerator')&&(!r.c||p.gear.includes('Microwave'))&&r.total>f
  let start=day-1
  while(start>=day-7&&!p.prep.includes(days[(start+7)%7]))start--
  let frozen=day-start>3
@@ -140,7 +151,7 @@ function generate(e){
  if(e){let data=new FormData(e.target);for(let [k,v] of data)p[k]=typeof s.p[k]=='number'?+v:v
  for(let k of ['gear','diet','prep','busy'])p[k]=data.getAll(k)}
  function fail(msg){if(e)$('[role=alert]').textContent=msg;else modal('<h2>Plan unchanged</h2>'+msg)}
- if(words(p.allergy).some(x=>!matches(x).length&&!['shellfish','oat','oats'].includes(x)))return fail('Unrecognized allergy. Use a specific ingredient name or a common allergen such as milk, egg or wheat.')
+ if(words(p.allergy).some(x=>!matches(x).length&&!['shellfish','fish','oat','oats','tofu','tuna','lentil','lentils'].includes(x)))return fail('Unrecognized allergy. Use a specific ingredient name or a common allergen such as milk, egg or wheat.')
  let pool=R.filter(r=>fits(r,p)),best,score=-Infinity,likes=words(p.like).flatMap(matches)
  if(types.some((_,t)=>!pool.some(r=>r.t==t)))return fail('No complete day matches your dietary, allergy and equipment settings. Review the filters or available appliances.')
  const minimum=types.map((_,t)=>Math.min(...pool.filter(r=>r.t===t).map(r=>cost(r,p))))
