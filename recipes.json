@@ -1,0 +1,1048 @@
+[
+ [
+  [
+   "banana",
+   1.0,
+   "each",
+   0.24,
+   105,
+   1,
+   0
+  ],
+  [
+   "blueberries",
+   60.0,
+   "g",
+   0.55,
+   35,
+   0,
+   0
+  ],
+  [
+   "apple",
+   1.0,
+   "each",
+   0.4,
+   95,
+   0,
+   0
+  ],
+  [
+   "avocado",
+   0.5,
+   "each",
+   0.6,
+   120,
+   2,
+   0
+  ],
+  [
+   "tomato",
+   1.0,
+   "each",
+   0.45,
+   22,
+   1,
+   0
+  ],
+  [
+   "cucumber",
+   0.5,
+   "each",
+   0.35,
+   20,
+   1,
+   0
+  ],
+  [
+   "spinach",
+   35.0,
+   "g",
+   0.35,
+   9,
+   1,
+   0
+  ],
+  [
+   "carrot",
+   1.0,
+   "each",
+   0.15,
+   30,
+   1,
+   0
+  ],
+  [
+   "lime",
+   0.5,
+   "each",
+   0.2,
+   10,
+   0,
+   0
+  ],
+  [
+   "ready-to-eat chicken",
+   100.0,
+   "g",
+   1.45,
+   165,
+   31,
+   1
+  ],
+  [
+   "canned chickpeas",
+   160.0,
+   "g",
+   0.55,
+   220,
+   12,
+   1
+  ],
+  [
+   "canned black beans",
+   160.0,
+   "g",
+   0.55,
+   205,
+   13,
+   1
+  ],
+  [
+   "ready-to-eat tofu",
+   150.0,
+   "g",
+   0.85,
+   180,
+   18,
+   1
+  ],
+  [
+   "canned tuna",
+   100.0,
+   "g",
+   1.0,
+   120,
+   26,
+   1
+  ],
+  [
+   "turkey slices",
+   90.0,
+   "g",
+   1.25,
+   110,
+   18,
+   1
+  ],
+  [
+   "canned lentils",
+   160.0,
+   "g",
+   0.6,
+   185,
+   14,
+   1
+  ],
+  [
+   "Greek yogurt",
+   200.0,
+   "g",
+   0.85,
+   140,
+   20,
+   2
+  ],
+  [
+   "cheddar",
+   30.0,
+   "g",
+   0.35,
+   120,
+   7,
+   2
+  ],
+  [
+   "hard-boiled eggs",
+   2.0,
+   "each",
+   0.65,
+   150,
+   12,
+   2
+  ],
+  [
+   "certified gluten-free quick oats",
+   60.0,
+   "g",
+   0.22,
+   228,
+   8,
+   3
+  ],
+  [
+   "whole wheat tortilla",
+   1.0,
+   "each",
+   0.35,
+   180,
+   5,
+   3
+  ],
+  [
+   "bread",
+   2.0,
+   "slices",
+   0.3,
+   170,
+   6,
+   3
+  ],
+  [
+   "ready-to-eat rice",
+   150.0,
+   "g",
+   0.78,
+   195,
+   4,
+   3
+  ],
+  [
+   "penne",
+   85.0,
+   "g",
+   0.28,
+   310,
+   11,
+   3
+  ],
+  [
+   "corn tortillas",
+   3.0,
+   "each",
+   0.38,
+   160,
+   4,
+   3
+  ],
+  [
+   "frozen broccoli",
+   100.0,
+   "g",
+   0.4,
+   35,
+   3,
+   4
+  ],
+  [
+   "frozen mixed vegetables",
+   100.0,
+   "g",
+   0.35,
+   60,
+   3,
+   4
+  ],
+  [
+   "peanut butter",
+   32.0,
+   "g",
+   0.2,
+   190,
+   8,
+   5
+  ],
+  [
+   "sunflower seeds",
+   25.0,
+   "g",
+   0.22,
+   145,
+   5,
+   5
+  ],
+  [
+   "shelf-stable soy milk",
+   200.0,
+   "ml",
+   0.42,
+   80,
+   7,
+   5
+  ],
+  [
+   "canned corn",
+   80.0,
+   "g",
+   0.3,
+   70,
+   2,
+   5
+  ],
+  [
+   "raisins",
+   30.0,
+   "g",
+   0.2,
+   90,
+   1,
+   5
+  ],
+  [
+   "salsa",
+   45.0,
+   "g",
+   0.2,
+   15,
+   0,
+   6
+  ],
+  [
+   "gluten-free tamari",
+   10.0,
+   "ml",
+   0.15,
+   6,
+   1,
+   6
+  ],
+  [
+   "vegan marinara",
+   125.0,
+   "g",
+   0.5,
+   70,
+   2,
+   6
+  ],
+  [
+   "cinnamon",
+   1.0,
+   "g",
+   0.04,
+   3,
+   0,
+   6
+  ],
+  [
+   "vegan gluten-free teriyaki sauce",
+   25.0,
+   "g",
+   0.25,
+   40,
+   0,
+   6
+  ],
+  [
+   "olive oil",
+   10.0,
+   "ml",
+   0.12,
+   90,
+   0,
+   6
+  ]
+ ],
+ [
+  {
+   "name": "Blueberry banana oats",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "Apple cinnamon oats",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    2,
+    35
+   ]
+  },
+  {
+   "name": "Peanut butter banana oats",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    27,
+    0
+   ]
+  },
+  {
+   "name": "Trail mix oatmeal",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    28,
+    31
+   ]
+  },
+  {
+   "name": "Blueberry protein oats",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    1,
+    16
+   ]
+  },
+  {
+   "name": "Cinnamon raisin oats",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    35,
+    31
+   ]
+  },
+  {
+   "name": "Apple crunch oats",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    2,
+    28
+   ]
+  },
+  {
+   "name": "Banana seed oats",
+   "t": 0,
+   "img": 0,
+   "method": "oats",
+   "ids": [
+    19,
+    29,
+    0,
+    28
+   ]
+  },
+  {
+   "name": "Berry crunch parfait",
+   "t": 0,
+   "img": 3,
+   "method": "layer",
+   "ids": [
+    16,
+    1,
+    28
+   ]
+  },
+  {
+   "name": "Apple pie yogurt",
+   "t": 0,
+   "img": 3,
+   "method": "layer",
+   "ids": [
+    16,
+    2,
+    35,
+    19
+   ]
+  },
+  {
+   "name": "Banana peanut parfait",
+   "t": 0,
+   "img": 3,
+   "method": "layer",
+   "ids": [
+    16,
+    0,
+    27
+   ]
+  },
+  {
+   "name": "Raisin oat yogurt",
+   "t": 0,
+   "img": 3,
+   "method": "layer",
+   "ids": [
+    16,
+    31,
+    19
+   ]
+  },
+  {
+   "name": "Blueberry oat parfait",
+   "t": 0,
+   "img": 3,
+   "method": "layer",
+   "ids": [
+    16,
+    1,
+    19
+   ]
+  },
+  {
+   "name": "Avocado tomato toast",
+   "t": 0,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Egg & spinach sandwich",
+   "t": 0,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    18,
+    6
+   ]
+  },
+  {
+   "name": "Banana peanut sandwich",
+   "t": 0,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    0,
+    27
+   ]
+  },
+  {
+   "name": "Turkey cheddar sandwich",
+   "t": 0,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    14,
+    17
+   ]
+  },
+  {
+   "name": "Sunrise egg burrito",
+   "t": 0,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    18,
+    32,
+    17
+   ]
+  },
+  {
+   "name": "Black bean breakfast wrap",
+   "t": 0,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    11,
+    3
+   ]
+  },
+  {
+   "name": "Tofu scramble wrap",
+   "t": 0,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    12,
+    6,
+    32
+   ]
+  },
+  {
+   "name": "Garden chicken wrap",
+   "t": 1,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    9,
+    6,
+    4
+   ]
+  },
+  {
+   "name": "Turkey avocado wrap",
+   "t": 1,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    14,
+    3,
+    6
+   ]
+  },
+  {
+   "name": "Tuna cucumber wrap",
+   "t": 1,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    13,
+    5,
+    16
+   ]
+  },
+  {
+   "name": "Southwest bean wrap",
+   "t": 1,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    11,
+    30,
+    32
+   ]
+  },
+  {
+   "name": "Chickpea crunch wrap",
+   "t": 1,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    10,
+    7,
+    6
+   ]
+  },
+  {
+   "name": "Cheddar chicken roll",
+   "t": 1,
+   "img": 1,
+   "method": "wrap",
+   "ids": [
+    20,
+    9,
+    17,
+    32
+   ]
+  },
+  {
+   "name": "Mediterranean chickpea salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    10,
+    5,
+    4,
+    37
+   ]
+  },
+  {
+   "name": "Lime lentil salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    15,
+    5,
+    8,
+    28
+   ]
+  },
+  {
+   "name": "Tuna & white rice salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    13,
+    22,
+    5
+   ]
+  },
+  {
+   "name": "Chickpea carrot slaw",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    10,
+    7,
+    28
+   ]
+  },
+  {
+   "name": "Spinach chicken salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    9,
+    6,
+    2,
+    28
+   ]
+  },
+  {
+   "name": "Tomato tofu salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    12,
+    4,
+    5,
+    37
+   ]
+  },
+  {
+   "name": "Corn & bean salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    11,
+    30,
+    8
+   ]
+  },
+  {
+   "name": "Sunny chickpea bowl",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    10,
+    28,
+    8
+   ]
+  },
+  {
+   "name": "Lentil corn salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    15,
+    30,
+    32
+   ]
+  },
+  {
+   "name": "Chickpea raisin salad",
+   "t": 1,
+   "img": 4,
+   "method": "toss",
+   "ids": [
+    10,
+    31,
+    28
+   ]
+  },
+  {
+   "name": "Turkey club",
+   "t": 1,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    14,
+    6,
+    4
+   ]
+  },
+  {
+   "name": "Cheddar apple sandwich",
+   "t": 1,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    17,
+    2
+   ]
+  },
+  {
+   "name": "Chickpea avocado sandwich",
+   "t": 1,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    10,
+    3
+   ]
+  },
+  {
+   "name": "Tuna tomato sandwich",
+   "t": 1,
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    13,
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Teriyaki chicken rice",
+   "t": 2,
+   "img": 2,
+   "method": "heat",
+   "ids": [
+    22,
+    9,
+    25,
+    36
+   ]
+  },
+  {
+   "name": "Tamari tofu rice",
+   "t": 2,
+   "img": 2,
+   "method": "heat",
+   "ids": [
+    22,
+    12,
+    26,
+    33
+   ]
+  },
+  {
+   "name": "Chicken broccoli melt",
+   "t": 2,
+   "img": 2,
+   "method": "heat",
+   "ids": [
+    22,
+    9,
+    25,
+    17
+   ]
+  },
+  {
+   "name": "Peanut chicken rice",
+   "t": 2,
+   "img": 2,
+   "method": "heat",
+   "ids": [
+    22,
+    9,
+    26,
+    27
+   ]
+  },
+  {
+   "name": "Teriyaki tofu bowl",
+   "t": 2,
+   "img": 2,
+   "method": "heat",
+   "ids": [
+    22,
+    12,
+    25,
+    36
+   ]
+  },
+  {
+   "name": "Black bean taco bowl",
+   "t": 2,
+   "img": 7,
+   "method": "toss",
+   "ids": [
+    11,
+    30,
+    22,
+    32
+   ]
+  },
+  {
+   "name": "Avocado bean tacos",
+   "t": 2,
+   "img": 7,
+   "method": "toss",
+   "ids": [
+    11,
+    24,
+    3,
+    32
+   ]
+  },
+  {
+   "name": "Chicken taco salad",
+   "t": 2,
+   "img": 7,
+   "method": "toss",
+   "ids": [
+    11,
+    9,
+    4,
+    32
+   ]
+  },
+  {
+   "name": "Corn & seed bowl",
+   "t": 2,
+   "img": 7,
+   "method": "toss",
+   "ids": [
+    11,
+    30,
+    28,
+    32
+   ]
+  },
+  {
+   "name": "Lime bean rice",
+   "t": 2,
+   "img": 7,
+   "method": "toss",
+   "ids": [
+    11,
+    22,
+    8,
+    30
+   ]
+  },
+  {
+   "name": "Black bean corn tacos",
+   "t": 2,
+   "img": 7,
+   "method": "toss",
+   "ids": [
+    11,
+    24,
+    32,
+    30
+   ]
+  },
+  {
+   "name": "Chicken marinara",
+   "t": 2,
+   "img": 5,
+   "method": "pasta",
+   "ids": [
+    23,
+    34,
+    9
+   ]
+  },
+  {
+   "name": "Lentil bolognese",
+   "t": 2,
+   "img": 5,
+   "method": "pasta",
+   "ids": [
+    23,
+    34,
+    15
+   ]
+  },
+  {
+   "name": "Spinach cheddar penne",
+   "t": 2,
+   "img": 5,
+   "method": "pasta",
+   "ids": [
+    23,
+    34,
+    6,
+    17
+   ]
+  },
+  {
+   "name": "Chickpea penne",
+   "t": 2,
+   "img": 5,
+   "method": "pasta",
+   "ids": [
+    23,
+    34,
+    10
+   ]
+  },
+  {
+   "name": "Tomato tuna pasta",
+   "t": 2,
+   "img": 5,
+   "method": "pasta",
+   "ids": [
+    23,
+    34,
+    13
+   ]
+  },
+  {
+   "name": "Tamari tofu stir-fry",
+   "t": 2,
+   "img": 8,
+   "method": "pan",
+   "ids": [
+    26,
+    37,
+    12,
+    33,
+    22
+   ]
+  },
+  {
+   "name": "Chicken veggie skillet",
+   "t": 2,
+   "img": 8,
+   "method": "pan",
+   "ids": [
+    26,
+    37,
+    9,
+    36
+   ]
+  },
+  {
+   "name": "Peanut tofu skillet",
+   "t": 2,
+   "img": 8,
+   "method": "pan",
+   "ids": [
+    26,
+    37,
+    12,
+    27
+   ]
+  },
+  {
+   "name": "Teriyaki chickpea stir-fry",
+   "t": 2,
+   "img": 8,
+   "method": "pan",
+   "ids": [
+    26,
+    37,
+    10,
+    36
+   ]
+  }
+ ]
+]
