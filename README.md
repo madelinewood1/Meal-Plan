@@ -10,8 +10,8 @@ Choose Plan My Week to set a budget, days, dietary restrictions, equipment and t
 
 - index.html and style.css provide the responsive interface.
 - app.js contains the planner, recipe methods, shopping calculations, storage and views.
-- recipes.json contains a food table and 70 recipes. Food rows store name, amount, unit, USD, kcal, protein grams and grocery category. Recipes reference zero-based ingredient IDs, method, meal type and photo tile.
-- hero.jpg, variety.jpg and meals.jpg are AI-generated illustrations of serving ideas. 25 food photos are shared across related recipes.
+- recipes.json contains a food table and 79 recipes. Food rows store name, amount, unit, USD, kcal, protein grams and grocery category. Recipes reference zero-based ingredient IDs, method, meal type and photo tile.
+- hero.jpg, variety.jpg, desserts.jpg and meals.jpg are AI-generated illustrations of serving ideas. 34 food photos are shared across related recipes.
 
 For GitHub Pages push these files to main. In Settings → Pages select Deploy from a branch, main and / (root). No build, accounts or API keys required.
 
@@ -23,4 +23,4 @@ Prices estimate portions consumed, not local retail package sizes. Pantry entrie
 
 Recipe and grocery quantities use approximate U.S. volumes, based on ingredient-specific teaspoons per serving in app.js. One cup equals 16 tablespoons or 48 teaspoons. Counts and slices stay in their original units. Nutrition and cost use the original portions.
 
-The library includes 20 oat-free breakfast options, 25 lunches and 25 dinners. Optional beverage suggestions do not change grocery or nutrition totals. Selected recipes are original student-friendly adaptations inspired by [Oh Sweet Basil](https://ohsweetbasil.com/easy-college-meals/). Retired breakfast IDs are removed from favorites and affected plans must be regenerated to avoid silently changing ingredients.
+The library includes 20 oat-free breakfast options, 25 lunches and 25 dinners plus 9 optional desserts. Optional beverage suggestions do not change grocery or nutrition totals. Selected recipes are original student-friendly adaptations inspired by [Oh Sweet Basil](https://ohsweetbasil.com/easy-college-meals/). Retired breakfast IDs are removed from favorites and affected plans must be regenerated to avoid silently changing ingredients.

@@ -440,6 +440,51 @@
    6,
    0,
    6
+  ],
+  [
+   "dairy-free dark chocolate chips",
+   14,
+   "g",
+   0.25,
+   75,
+   1,
+   5
+  ],
+  [
+   "strawberries",
+   80,
+   "g",
+   0.7,
+   26,
+   1,
+   0
+  ],
+  [
+   "mango chunks",
+   80,
+   "g",
+   0.6,
+   50,
+   1,
+   0
+  ],
+  [
+   "chia seeds",
+   24,
+   "g",
+   0.3,
+   120,
+   4,
+   5
+  ],
+  [
+   "unsweetened cocoa powder",
+   5,
+   "g",
+   0.1,
+   12,
+   1,
+   5
   ]
  ],
  [
@@ -1887,6 +1932,250 @@
     "Lemon water",
     "Peach iced tea"
    ]
+  },
+  {
+   "t": 3,
+   "name": "Blueberry chocolate yogurt bark",
+   "img": 25,
+   "method": "sweet",
+   "ids": [
+    16,
+    1,
+    49
+   ],
+   "timing": [
+    5,
+    0,
+    0,
+    "Freezer"
+   ],
+   "steps": [
+    "Line a small tray with parchment paper.",
+    "Spread yogurt about a quarter inch thick. Rinse and dry berries so they freeze without excess ice.",
+    "Scatter berries and chocolate chips over the yogurt and gently press them in.",
+    "Freeze flat for about 3 hours until firm. Break into pieces and let soften briefly before eating."
+   ],
+   "swap": "Use chopped strawberries instead of blueberries.",
+   "storage": "Keep frozen in a sealed box with parchment between layers. Eat within two weeks for best texture.",
+   "wait": 180,
+   "source": true
+  },
+  {
+   "t": 3,
+   "name": "Warm cinnamon raisin apple",
+   "img": 26,
+   "method": "sweet",
+   "ids": [
+    2,
+    35,
+    31
+   ],
+   "timing": [
+    4,
+    4,
+    0,
+    "Microwave"
+   ],
+   "steps": [
+    "Core the apple and cut into half-inch chunks.",
+    "Place in a microwave-safe bowl with raisins, cinnamon and a tablespoon of water per apple.",
+    "Cover loosely and microwave on high for 2 minutes. Stir carefully and continue in 30-second bursts until fork-tender.",
+    "Rest a minute before lifting the cover away from your face. Spoon the juices over the fruit."
+   ],
+   "swap": "Try a firm pear instead of apple.",
+   "storage": "Refrigerate promptly for up to two days. Serve cold or reheat to 165°F.",
+   "wait": 0,
+   "source": false
+  },
+  {
+   "t": 3,
+   "name": "Chocolate peanut butter mug cake",
+   "img": 27,
+   "method": "sweet",
+   "ids": [
+    0,
+    27,
+    53,
+    49
+   ],
+   "timing": [
+    3,
+    2,
+    0,
+    "Microwave"
+   ],
+   "steps": [
+    "Mash a very ripe banana in a large microwave-safe mug, one mug per serving.",
+    "Stir in peanut butter and cocoa until no dry streaks remain.",
+    "Fold in half the chips and scatter the rest on top. Leave half the mug empty for expansion.",
+    "Microwave for 60 seconds, then in 15-second bursts until thick and fudgy. Rest 1 minute before eating."
+   ],
+   "swap": "Use sunflower seed butter instead of peanut butter.",
+   "storage": "Mix just before microwaving. Enjoy warm for the softest texture.",
+   "wait": 0,
+   "source": false
+  },
+  {
+   "t": 3,
+   "name": "Frozen chocolate banana bites",
+   "img": 28,
+   "method": "sweet",
+   "ids": [
+    0,
+    49,
+    27
+   ],
+   "timing": [
+    5,
+    0,
+    0,
+    "Freezer"
+   ],
+   "steps": [
+    "Peel and cut banana into an even number of thick coins.",
+    "Spread a little peanut butter on half the coins.",
+    "Press chocolate chips into the spread and top with the remaining coins.",
+    "Freeze on parchment for 1 hour. Let soften slightly before biting."
+   ],
+   "swap": "Try sunflower seed butter instead of peanut butter.",
+   "storage": "Transfer frozen bites to a sealed container and use within two weeks.",
+   "wait": 60,
+   "source": false
+  },
+  {
+   "t": 3,
+   "name": "Strawberry cheesecake yogurt cup",
+   "img": 29,
+   "method": "sweet",
+   "ids": [
+    16,
+    50,
+    40,
+    35
+   ],
+   "timing": [
+    5,
+    0,
+    0,
+    ""
+   ],
+   "steps": [
+    "Wash, hull and dice strawberries.",
+    "Crush half the berries into the yogurt for a pink swirl.",
+    "Crumble rice cakes and toss with cinnamon for a crunchy base.",
+    "Layer crumbs, berry yogurt and diced fruit in a glass. Finish with reserved crumbs."
+   ],
+   "swap": "Swap strawberries for blueberries.",
+   "storage": "Refrigerate yogurt and fruit separately up to one day. Add crumbs at serving time.",
+   "wait": 0,
+   "source": true
+  },
+  {
+   "t": 3,
+   "name": "Chocolate crunch rice cakes",
+   "img": 30,
+   "method": "sweet",
+   "ids": [
+    40,
+    27,
+    49
+   ],
+   "timing": [
+    3,
+    0,
+    0,
+    ""
+   ],
+   "steps": [
+    "Set out the rice cakes on a dry plate.",
+    "Stir the peanut butter until smooth.",
+    "Spread an even layer over each rice cake without pressing too hard.",
+    "Sprinkle with chocolate chips and press lightly so they stick."
+   ],
+   "swap": "Use sunflower seed butter instead of peanut butter.",
+   "storage": "Pack the toppings separately and assemble at serving time to keep the cakes crisp.",
+   "wait": 0,
+   "source": false
+  },
+  {
+   "t": 3,
+   "name": "Mango coconut chia pudding",
+   "img": 31,
+   "method": "sweet",
+   "ids": [
+    42,
+    51,
+    52
+   ],
+   "timing": [
+    5,
+    0,
+    0,
+    "Refrigerator"
+   ],
+   "steps": [
+    "Shake the coconut milk and pour into a jar with a lid.",
+    "Whisk in chia seeds. Wait 5 minutes and whisk again to break up clumps.",
+    "Cover and refrigerate at least 4 hours until thickened.",
+    "Mash half the mango into a sauce. Spoon over the pudding and finish with the remaining chunks."
+   ],
+   "swap": "Try diced strawberries in place of mango.",
+   "storage": "Keep covered in the refrigerator for up to two days. Add the fruit before serving.",
+   "wait": 240,
+   "source": false
+  },
+  {
+   "t": 3,
+   "name": "Chocolate strawberry skewers",
+   "img": 32,
+   "method": "sweet",
+   "ids": [
+    50,
+    49
+   ],
+   "timing": [
+    5,
+    1,
+    0,
+    "Microwave"
+   ],
+   "steps": [
+    "Rinse, hull and dry strawberries thoroughly.",
+    "Thread onto short skewers or arrange on a plate.",
+    "Melt chocolate chips in a dry microwave-safe bowl in 15-second bursts, stirring after each until smooth.",
+    "Drizzle over berries with a spoon. Let the coating set before serving."
+   ],
+   "swap": "Use banana chunks instead of berries.",
+   "storage": "Refrigerate promptly and enjoy the same day. Keep finished fruit in a single layer.",
+   "wait": 0,
+   "source": false
+  },
+  {
+   "t": 3,
+   "name": "Blueberry banana nice cream",
+   "img": 33,
+   "method": "sweet",
+   "ids": [
+    0,
+    1,
+    29
+   ],
+   "timing": [
+    5,
+    0,
+    0,
+    "Blender"
+   ],
+   "steps": [
+    "Slice the peeled banana and freeze flat for at least 3 hours.",
+    "Add washed blueberries and frozen banana to a blender rated for frozen fruit.",
+    "Add a tablespoon of soy milk at a time, blending in short bursts. Turn the blender off before scraping down the sides.",
+    "Stop when the mixture looks like soft serve. Scoop into bowls and serve any remaining soy milk alongside."
+   ],
+   "swap": "Use strawberries instead of blueberries.",
+   "storage": "Keep banana slices frozen until blending. Serve immediately for the smoothest texture.",
+   "wait": 180,
+   "source": false
   }
  ]
 ]

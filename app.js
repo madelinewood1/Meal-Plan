@@ -1,6 +1,7 @@
 const $=s=>document.querySelector(s), main=$('main'),pop=$('dialog')
 const tabs=['Home','My Meal Plan','Meal Prep','Grocery List','Recipe Library','My Pantry','Favorites'], days='Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split(' '),types=['Breakfast','Lunch','Dinner'],appliances=['Microwave','Oven','Stovetop','Air fryer','Blender','Refrigerator','Freezer'], diets=['Vegetarian','Vegan','High-protein','Gluten-free','Dairy-free'],skills=['Beginner','Intermediate','Advanced']
 let s=JSON.parse(localStorage.getItem('campus')||'null')||{p:{budget:75,count:7,people:1,diet:[],gear:appliances,busy:[],prep:['Sunday'],minutes:90,daily:45,skill:skills[0],style:'Variety'},fav:[],plan:[],stock:{},ticks:{}}
+s.sweets ??= {}
 let F,R,page=0,filter='',query=''
 const save=()=>localStorage.setItem('campus',JSON.stringify(s)),money=n=>'$'+n.toFixed(2),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),join=a=>a.join(''),sum=a=>a.reduce((x,y)=>x+y,0),btn=(label,fn,c='soft')=>`<button class="${c}" onclick="${fn}">${label}</button>`, options=(a,v)=>join(a.map(x=>`<option ${x==v?'selected':''}>${esc(x)}</option>`))
 const methods={
@@ -10,10 +11,10 @@ eggs:[3,5,5,'Stovetop'], soup:[5,10,4,'Stovetop'], noodle:[5,15,4,'Stovetop'],
 fried:[4,12,10,'Stovetop'], bake:[12,22,0,'Oven'], pizza:[7,13,0,'Oven'],
 layer:[4,0,0,''],stack:[5,0,0,''],wrap:[5,0,0,''],toss:[5,0,0,''],
 heat:[4,8,1,'Microwave'],pasta:[5,14,3,'Stovetop'],pan:[5,10,8,'Stovetop']}
-fetch('recipes.json?v=3').then(x=>x.json()).then(([foods,recipes])=>{
+fetch('recipes.json?v=4').then(x=>x.json()).then(([foods,recipes])=>{
  F=foods;R=recipes.map((r,id)=>{
- let [a,c,h,tool]=methods[r.method],val=i=>sum(r.ids.map(j=>F[j][i]))
- return {...r,id,a,c,h,tool,total:a+c,cost:val(3),cal:val(4),protein:val(5),level:r.method=='pan'?1:0}
+ let [a,c,h,tool]=r.timing||methods[r.method],val=i=>sum(r.ids.map(j=>F[j][i]))
+ return {...r,id,a,c,h,tool,total:a+c+(r.wait||0),cost:val(3),cal:val(4),protein:val(5),level:r.method=='pan'?1:0}
  })
  if(!s.libraryVersion){
    const retired=[0,1,2,3,4,5,6,7,9,11,12]
@@ -28,10 +29,11 @@ function modal(html){pop.innerHTML=btn('×','pop.close()','close')+html;pop.quer
 function go(n){page=n;pop.close();filter=query='';draw();scrollTo(0,0)}
 function heart(id){return btn(s.fav.includes(id)?'♥':'♡',`favorite(${id})`, 'heart '+(s.fav.includes(id)?'saved':'')).replace('<button','<button aria-label="Toggle favorite" aria-pressed="'+s.fav.includes(id)+'"')}
 function favorite(id){s.fav=s.fav.includes(id)?s.fav.filter(x=>x!=id):[...s.fav,id];save();draw();if(pop.open)pop.querySelector('.heart').outerHTML=heart(id)}
+function dessertPhoto(i){return `background-image:url(desserts.jpg);background-position:${i%3*50}% ${Math.floor(i/3)*50}%`}
 function photoStyle(i){return `background-image:url(variety.jpg);background-size:400% auto;background-position:${(i%4)*100/3}% ${Math.floor(i/4)*100/3}%`}
 function card(id,k=-1){
  let r=R[id],batch=k>=0&&schedule().batches.find(x=>x.slots.includes(k)),prev=batch&&batch.slots[0]!==k,b=!!batch
- return `<article><button class="photo" aria-label="Open ${r.name}" onclick="recipe(${id})" style="${r.img>=9?photoStyle(r.img-9):`background-position:${r.img%3*50}% ${Math.floor(r.img/3)*50}%`}"></button>${heart(id)}<div class=pad><span class=tag>${types[r.t]}</span>${btn(r.name,'recipe('+id+')','title')}<p>◷ ${r.total} min · ${money(r.cost)} / serving</p><small>${r.cal} kcal · ${r.protein} g protein · ${skills[r.level]}</small>${k<0?'':`<p><small>${r.a} min prep + ${r.c} min cook<br>${b?(prev?'Leftovers':'Prepped ahead'):'Make fresh'} · ${b?finish(r):r.total} min to serve</small></p><div class=row>${btn('Swap','swap('+k+')')}${check('m'+k,'Done')}</div>`}</div></article>`
+ return `<article><button class="photo" aria-label="Open ${r.name}" onclick="recipe(${id})" style="${r.img>=25?dessertPhoto(r.img-25):r.img>=9?photoStyle(r.img-9):`background-position:${r.img%3*50}% ${Math.floor(r.img/3)*50}%`}"></button>${heart(id)}<div class=pad><span class=tag>${(types[r.t]||'Desserts')}</span>${btn(r.name,'recipe('+id+')','title')}<p>◷ ${r.total} min · ${money(r.cost)} / serving</p><small>${r.cal} kcal · ${r.protein} g protein · ${skills[r.level]}</small>${k<0?'':`<p><small>${r.a} min prep + ${r.c} min cook<br>${b?(prev?'Leftovers':'Prepped ahead'):'Make fresh'} · ${b?finish(r):r.total} min to serve</small></p><div class=row>${btn('Swap','swap('+k+')')}${check('m'+k,'Done')}</div>`}</div></article>`
 }
 function draw(){
  $('nav').innerHTML=join(tabs.map((x,i)=>btn(x,'go('+i+')',i===page?'on':'')))
@@ -43,25 +45,25 @@ function draw(){
  if(page===2)body.innerHTML=prepView()
  if(page===3)body.innerHTML=groceries()
  if(page===5)body.innerHTML=pantry()
- if(page===4||page===6){body.innerHTML=`<div class=bar><input type=search aria-label="Search recipes" placeholder="Search recipes or ingredients" value="${esc(query)}" oninput="query=this.value;library()"><select aria-label="Filter recipes" onchange="filter=this.value;library()">${options(['All recipes',...types,'Quick Meals','Fits my preferences'],filter)}</select></div><div class=grid id=results></div>`;library()}
+ if(page===4||page===6){body.innerHTML=`<div class=bar><input type=search aria-label="Search recipes" placeholder="Search recipes or ingredients" value="${esc(query)}" oninput="query=this.value;library()"><select aria-label="Filter recipes" onchange="filter=this.value;library()">${options(['All recipes',...types,'Desserts','Quick Meals','Fits my preferences'],filter)}</select></div><div class=grid id=results></div>`;library()}
 }
 const note='<p><small>U.S. measures are approximate. Wash fresh produce before preparing. Use fully cooked meats. Measure meats and tofu diced, cheese shredded, canned foods drained and pasta dry. Prices, nutrition and times are estimates. Photos illustrate meal styles. Check ingredient labels for allergens.</small></p>'
 function library(){
- $('#results').innerHTML=join(R.filter(r=>(page==4||s.fav.includes(r.id))&&(r.name+' '+r.ids.map(j=>F[j][0]).join(' ')).toLowerCase().includes(query.toLowerCase())&&(!filter||filter=='All recipes'||filter==types[r.t]||filter=='Quick Meals'&&r.total<15||filter=='Fits my preferences'&&fits(r,s.p))).map(r=>card(r.id)))||'<p>No matches. Use the heart on a meal to save it to Favorites.</p>'
+ $('#results').innerHTML=join(R.filter(r=>(page==4||s.fav.includes(r.id))&&(r.name+' '+r.ids.map(j=>F[j][0]).join(' ')).toLowerCase().includes(query.toLowerCase())&&(!filter||filter=='All recipes'||filter==(types[r.t]||'Desserts')||filter=='Quick Meals'&&r.total<15||filter=='Fits my preferences'&&fits(r,s.p))).map(r=>card(r.id)))||'<p>No matches. Use the heart on a meal to save it to Favorites.</p>'
 }
 const safety='Refrigerate promptly in shallow containers at 40°F or below within 2 hours (1 hour above 90°F). Use cooked batches within 3 days. Freeze extra cooked portions promptly at 0°F. Thaw overnight in the fridge. Reheat leftovers to 165°F, stirring and checking with a thermometer.'
 function recipe(id,n=s.p.people){
  let r=R[id]
- const prep=r.method==='blend'?'Chill the liquid and wash produce ahead. Keep the banana whole until blending. Blend fresh and drink immediately.':r.c&&id!==63?'Divide into single servings in shallow containers. Label with the cooking date. Reheat one portion at a time in a vented microwave-safe dish, checking every 30 seconds until 165°F throughout.': 'Prepare components up to a day ahead. Keep wet fillings separate from dry ingredients, refrigerate perishables and assemble just before serving. Avoid freezing assembled meals.'
+ const prep=r.storage|| (r.method==='blend'?'Chill the liquid and wash produce ahead. Keep the banana whole until blending. Blend fresh and drink immediately.':r.c&&id!==63?'Divide into single servings in shallow containers. Label with the cooking date. Reheat one portion at a time in a vented microwave-safe dish, checking every 30 seconds until 165°F throughout.': 'Prepare components up to a day ahead. Keep wet fillings separate from dry ingredients, refrigerate perishables and assemble just before serving. Avoid freezing assembled meals.')
  const pairing=r.drinks?`<div class="box drinks"><h3>Drinks with dinner</h3><ul>${join(r.drinks.map(d=>'<li>'+d+'</li>'))}</ul><small>Optional, per person. Drinks are separate from grocery and nutrition totals. Check ingredients for allergens.</small></div>`:''
  
- modal(`<h2>${r.name}</h2><div class=row><label>Servings <input id=serv type=number min=1 max=210 value="${n}" oninput="scaleMeal(${id})"></label><div style="position:relative;width:60px;height:60px">${heart(id)}</div></div><p>${r.a} min prep · ${r.c} min cook · ${r.total} min total · ${r.tool||'No cooking appliance'} · ${skills[r.level]}</p><p>${r.cal} kcal · ${r.protein} g protein · ${money(r.cost)} per serving</p><h3>Ingredients</h3><ul id=amount></ul><h3>Directions</h3><ol>${join(r.steps.map(step=>'<li>'+step+'</li>'))}</ol>${pairing}<h3>Prep & storage</h3><p>${prep}</p><p>${safety}</p><h3>Ingredient swap</h3><p>${r.swap} Recheck allergies and adjust shopping manually.</p>${r.source?'<p>Inspired by <a href="https://ohsweetbasil.com/easy-college-meals/" target="_blank" rel="noopener">Oh Sweet Basil’s easy college meals</a>.</p>':''}${note}`);scaleMeal(id)
+ modal(`<h2>${r.name}</h2><div class=row><label>Servings <input id=serv type=number min=1 max=210 value="${n}" oninput="scaleMeal(${id})"></label><div style="position:relative;width:60px;height:60px">${heart(id)}</div></div><p>${r.a} min prep · ${r.c} min cook · ${r.total} min total · ${r.wait?r.wait+' min chill · ':''}${id===78?'Freezer + ':''}${r.tool||'No cooking appliance'} · ${skills[r.level]}</p><p>${r.cal} kcal · ${r.protein} g protein · ${money(r.cost)} per serving</p><h3>Ingredients</h3><ul id=amount></ul><h3>Directions</h3><ol>${join(r.steps.map(step=>'<li>'+step+'</li>'))}</ol>${pairing}<h3>Prep & storage</h3><p>${prep}</p><p>${safety}</p><h3>Ingredient swap</h3><p>${r.swap} Recheck allergies and adjust shopping manually.</p>${r.source?'<p>Inspired by <a href="https://ohsweetbasil.com/easy-college-meals/" target="_blank" rel="noopener">Oh Sweet Basil’s easy college meals</a>.</p>':''}${note}`);scaleMeal(id)
 }
 // Approximate US teaspoons per serving, keyed by food ID. Scale before formatting.
 const volumes = {
   1:19, 6:56, 9:34, 10:48, 11:45, 12:30, 13:32, 14:32, 15:39,
   16:39, 17:12, 19:36, 22:45, 23:42, 25:32, 26:32, 27:6, 28:9,
-  29:40, 30:24, 31:9, 32:9, 33:2, 34:24, 35:0.375, 36:4, 37:2,38:24,42:24,43:1,44:48,45:24,46:6,47:24,48:0.5
+  29:40, 30:24, 31:9, 32:9, 33:2, 34:24, 35:0.375, 36:4, 37:2,38:24,42:24,43:1,44:48,45:24,46:6,47:24,48:0.5,49:3,50:24,51:24,52:6,53:3
 }
 function fraction(value) {
   const whole=Math.floor(value)
@@ -95,7 +97,7 @@ ${boxes('gear','Available appliances',appliances)}${boxes('prep','Preferred prep
 <div role=alert></div><button class=primary>Generate My Meal Plan</button></form>`)
 }
 const words=x=>(x||'').toLowerCase().split(',').map(x=>x.trim()).filter(Boolean)
-const groups={oat:[],oats:[],milk:[16,17,38,46,47],dairy:[16,17,38,46,47],soy:[12,29,33,36],wheat:[20,21,23,41,45],gluten:[20,21,23,41,45],egg:[18,19,21,23],fish:[13],peanut:[27],nut:[27,46],sesame:[36],shellfish:[],meat:[9,13,14],beans:[10,11],cheese:[17,38,46,47],berries:[1],lactose:[16,17,38,46,47]}
+const groups={oat:[],oats:[],milk:[16,17,38,46,47],dairy:[16,17,38,46,47],soy:[12,29,33,36],wheat:[20,21,23,41,45],gluten:[20,21,23,41,45],egg:[18,19,21,23],fish:[13],peanut:[27],nut:[27,46],sesame:[36],shellfish:[],meat:[9,13,14],beans:[10,11],cheese:[17,38,46,47],berries:[1,50],lactose:[16,17,38,46,47]}
 function matches(x){let t=x.replace(/ies$/,'y').replace(/s$/,'');return groups[x]||groups[t]||F.flatMap(([n],j)=>n.toLowerCase().includes(t)&&t?[j]:[])}
 function fits(r,p){
  let d=x=>p.diet.includes(x),ban=[...words(p.allergy),...words(p.avoid)].flatMap(matches)
@@ -103,7 +105,7 @@ function fits(r,p){
  if(d('Vegan')||d('Dairy-free'))ban.push(16,17,38,46,47)
  if(d('Vegan'))ban.push(18,19)
  if(d('Gluten-free'))ban.push(20,21,23,41,45)
- return !r.ids.some(j=>ban.includes(j))&&(!d('High-protein')||r.protein>=20)&&(!r.tool||p.gear.includes(r.tool))&&skills.indexOf(p.skill)>=r.level&&(!r.ids.some(j=>[25,26].includes(j))||p.gear.includes('Freezer'))
+ return (r.id!==78||p.gear.includes('Freezer'))&&!r.ids.some(j=>ban.includes(j))&&(r.t===3||!d('High-protein')||r.protein>=20)&&(!r.tool||p.gear.includes(r.tool))&&skills.indexOf(p.skill)>=r.level&&(!r.ids.some(j=>[25,26].includes(j))||p.gear.includes('Freezer'))
 }
 function age(j){let d=s.stock[j];return d?Math.round((Date.parse(d)-Date.parse(new Date().toLocaleDateString('sv-SE')))/86400000):Infinity}
 function owned(j,p){return j in s.stock?age(j)>=0:words(p.have).some(x=>matches(x).includes(j))}
@@ -127,7 +129,7 @@ function schedule(plan=s.plan,p=s.p){
 }
 function valid(plan,p){
  let t=schedule(plan,p)
- return t.daily.every(x=>x<=p.daily)&&plan.every((id,k)=>!p.busy.includes(days[Math.floor(k/3)])||t.ahead.has(k)||R[id].total<=5)
+ return t.daily.every((x,i)=>x+(p===s.p&&s.sweets[i]!=null?R[s.sweets[i]].a+R[s.sweets[i]].c:0)<=p.daily)&&plan.every((id,k)=>!p.busy.includes(days[Math.floor(k/3)])||t.ahead.has(k)||R[id].total<=5)
 }
 function generate(e){
  e?.preventDefault()
@@ -155,7 +157,7 @@ function generate(e){
  if(plan.length==3*p.count&&value>score){best=plan;score=value}
  }
  if(!best)return fail('Could not fit the full plan within your budget and time limits. Try fewer days, more cooking time or a higher budget.')
- s.refreshPlan=false;s.p=p;s.plan=best;s.ticks={};save();go(1)
+ s.refreshPlan=false;s.p=p;s.sweets={};s.plan=best;s.ticks={};save();go(1)
 }
 function swap(k){
  let choices=R.filter(r=>r.t===k%3&&r.id!==s.plan[k]&&fits(r,s.p)).filter(r=>{let a=s.plan.slice();a[k]=r.id;return valid(a,s.p)&&totalCost(a)<=s.p.budget+.00001})
@@ -164,10 +166,24 @@ function swap(k){
 function replaceMeal(k,id){s.plan[k]=id;delete s.ticks['m'+k];resetLists();pop.close()}
 function resetLists(){for(let k in s.ticks)if(!k.startsWith('m'))delete s.ticks[k];save();draw()}
 function check(key,label){return `<label class="${s.ticks[key]?'done':''}"><input type=checkbox ${s.ticks[key]?'checked':''} onchange="s.ticks['${key}']=this.checked;save();draw()"> ${label}</label>`}
-function totalCost(plan=s.plan){return sum(plan.map(i=>cost(R[i],s.p)))}
+function totalCost(plan=s.plan){return sum([...plan,...Object.values(s.sweets)].map(i=>cost(R[i],s.p)))}
+function dessertRow(i){
+ const id=s.sweets[i]
+ return '<div class="row box">'+(id==null?btn('+ Add dessert','chooseSweet('+i+')'):btn(R[id].name,'recipe('+id+')')+check('mDessert'+i,'Done')+btn('Change','chooseSweet('+i+')')+btn('Remove','setSweet('+i+')'))+'</div>'
+}
+function chooseSweet(i){
+ const base=totalCost()-(s.sweets[i]==null?0:cost(R[s.sweets[i]],s.p))
+ const list=R.filter(r=>r.t===3&&fits(r,s.p)&&base+cost(r,s.p)<=s.p.budget+.00001&&r.a+r.c+schedule().daily[i]<=s.p.daily&&(!s.p.busy.includes(days[i])||r.a+r.c<=5))
+ modal('<h2>'+days[i]+' dessert</h2><p>Optional treats follow your budget, allergies and equipment. The protein target applies to meals only. Allow extra time for chilling.</p>'+ (join(list.map(r=>'<p>'+btn(r.name+' · '+money(cost(r,s.p))+' · '+r.total+' min','setSweet('+i+','+r.id+')')+'</p>'))||'No dessert fits the remaining budget and time with these preferences.'))
+}
+function setSweet(i,id){
+ if(id==null)delete s.sweets[i];else s.sweets[i]=id
+ delete s.ticks['mDessert'+i];pop.close();resetLists()
+}
 function week(){
- let t=schedule(),p=s.p,c=totalCost(),n=s.plan.length
- return `<div class=bar>${btn('Edit preferences','setup()')}${btn('Regenerate week','generate()','primary')}</div><div class=box><div class=bar><h3>${money(c)} of ${money(p.budget)}</h3><strong>${money(p.budget-c)} remaining</strong></div><progress max="${p.budget}" value="${c}"></progress><div class=grid>${join([[n,'meals planned'],[money(c/n/p.people),'per serving'],[t.prep,'min in prep sessions'],[t.active,'min active prep & cooking'],[t.wait,'min unattended'],[t.reheat,'min reheating or assembly'],[Math.round(sum(t.daily)/p.count),'min/day outside prep'],[t.saved,'min saved'],[t.ahead.size,'prepared ahead']].map(([v,l])=>`<div><span class=metric>${v}</span>${l}</div>`))}</div></div><p>Prep sessions are included in active and unattended time. Estimates assume one batch fits your equipment.</p>${join(days.map((d,i)=>`<div class=bar style="margin-top:28px"><h3>${d}</h3>${i<p.count?(p.busy.includes(d)?'Busy · ':'')+t.daily[i]+' min outside prep':'Off'}</div><div class="grid week">${join(s.plan.slice(i*3,i*3+3).map((id,j)=>card(id,i*3+j)))}</div>`))}`
+ let t=schedule(),p=s.p,c=totalCost(),n=s.plan.length+Object.keys(s.sweets).length
+ for(const [i,id] of Object.entries(s.sweets)){const r=R[id];t.daily[i]+=r.a+r.c;t.active+=r.a;t.wait+=r.c}
+ return `<div class=bar>${btn('Edit preferences','setup()')}${btn('Regenerate week','generate()','primary')}</div><div class=box><div class=bar><h3>${money(c)} of ${money(p.budget)}</h3><strong>${money(p.budget-c)} remaining</strong></div><progress max="${p.budget}" value="${c}"></progress><div class=grid>${join([[n,'meals & desserts'],[money(c/n/p.people),'per serving'],[t.prep,'min in prep sessions'],[t.active,'min active prep & cooking'],[t.wait,'min unattended'],[t.reheat,'min reheating or assembly'],[Math.round(sum(t.daily)/p.count),'min/day outside prep'],[t.saved,'min saved'],[t.ahead.size,'prepared ahead']].map(([v,l])=>`<div><span class=metric>${v}</span>${l}</div>`))}</div></div><p>Prep sessions are included in active and unattended time. Desserts are optional. Chilling time is separate. Regenerating clears dessert selections.</p>${join(days.map((d,i)=>`<div class=bar style="margin-top:28px"><h3>${d}</h3>${i<p.count?(p.busy.includes(d)?'Busy · ':'')+t.daily[i]+' min outside prep':'Off'}</div><div class="grid week">${join(s.plan.slice(i*3,i*3+3).map((id,j)=>card(id,i*3+j)))}</div>${i<p.count?dessertRow(i):''}`))}`
 }
 function prepView(){
  let t=schedule(),starts=[...new Set(t.batches.map(b=>b.start))].sort((a,b)=>a-b)
@@ -181,7 +197,7 @@ function prepView(){
 }
 function changePrep(e){e.preventDefault();let p={...s.p,prep:new FormData(e.target).getAll('prep')};if(!valid(s.plan,p))return $('[role=alert]').textContent='These days would exceed your cooking limits. Try another day.';s.p=p;resetLists()}
 function groceries(){
- let counts={};s.plan.forEach(i=>R[i].ids.forEach(j=>counts[j]=(counts[j]||0)+s.p.people))
+ let counts={};[...s.plan,...Object.values(s.sweets)].forEach(i=>R[i].ids.forEach(j=>counts[j]=(counts[j]||0)+s.p.people))
  return '<div class=bar><h3>Estimated total · '+money(totalCost())+'</h3>'+btn('Print list','window.print()')+'</div><p class=noprint>Choose “Have it” to move the full quantity to My Pantry.</p>'+join(['Fruits and vegetables','Meat and protein','Dairy and eggs','Grains and bread','Frozen foods','Pantry items','Seasonings and sauces'].map((name,i)=>{
  let rows=join(Object.keys(counts).filter(j=>F[j][6]==i&&!owned(+j,s.p)).map(j=>{
  let [n,,,c]=F[j];return '<div class=bar>'+check('g'+j,n+' · '+measure(j,counts[j]))+'<div>'+money(c*counts[j])+' '+btn('Have it','stock('+j+')')+'</div></div>'
