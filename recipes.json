@@ -172,13 +172,13 @@
    2
   ],
   [
-   "certified gluten-free quick oats",
-   60.0,
-   "g",
-   0.22,
-   228,
-   8,
-   3
+   "large eggs",
+   2,
+   "each",
+   0.58,
+   144,
+   13,
+   2
   ],
   [
    "whole wheat tortilla",
@@ -341,104 +341,267 @@
    90,
    0,
    6
+  ],
+  [
+   "cottage cheese",
+   110,
+   "g",
+   0.6,
+   100,
+   13,
+   2
+  ],
+  [
+   "russet potato",
+   1,
+   "each",
+   0.5,
+   165,
+   4,
+   0
+  ],
+  [
+   "plain rice cakes",
+   2,
+   "each",
+   0.36,
+   70,
+   1,
+   3
+  ],
+  [
+   "whole wheat pita",
+   1,
+   "each",
+   0.45,
+   165,
+   6,
+   3
+  ],
+  [
+   "light coconut milk",
+   120,
+   "ml",
+   0.6,
+   88,
+   1,
+   5
+  ],
+  [
+   "curry powder",
+   2,
+   "g",
+   0.05,
+   6,
+   0,
+   6
+  ],
+  [
+   "vegetable broth",
+   240,
+   "ml",
+   0.45,
+   15,
+   1,
+   5
+  ],
+  [
+   "red enchilada sauce",
+   120,
+   "ml",
+   0.55,
+   60,
+   1,
+   6
+  ],
+  [
+   "basil pesto with Parmesan and pine nuts",
+   30,
+   "g",
+   0.7,
+   150,
+   3,
+   6
+  ],
+  [
+   "mozzarella",
+   55,
+   "g",
+   0.7,
+   155,
+   13,
+   2
+  ],
+  [
+   "garlic powder",
+   2,
+   "g",
+   0.04,
+   6,
+   0,
+   6
   ]
  ],
  [
   {
-   "name": "Blueberry banana oats",
    "t": 0,
-   "img": 0,
-   "method": "oats",
+   "name": "Spinach cheddar egg bites",
+   "img": 9,
+   "method": "bites",
    "ids": [
     19,
+    6,
+    17,
+    38
+   ],
+   "steps": [
+    "Heat the oven to 350°F. Set three silicone muffin cups per serving on a baking sheet.",
+    "Pat spinach dry, chop finely and divide among the cups with the shredded cheddar.",
+    "Whisk eggs with cottage cheese until the yolks disappear. Fill cups no more than three-quarters full.",
+    "Bake 18–22 minutes, until centers reach 160°F. Rest 3 minutes before lifting out."
+   ],
+   "swap": "Use mozzarella instead of cheddar for a milder bite.",
+   "source": true
+  },
+  {
+   "t": 0,
+   "name": "Blueberry banana smoothie",
+   "img": 10,
+   "method": "blend",
+   "ids": [
     29,
     1,
-    0
-   ]
-  },
-  {
-   "name": "Apple cinnamon oats",
-   "t": 0,
-   "img": 0,
-   "method": "oats",
-   "ids": [
-    19,
-    29,
-    2,
-    35
-   ]
-  },
-  {
-   "name": "Peanut butter banana oats",
-   "t": 0,
-   "img": 0,
-   "method": "oats",
-   "ids": [
-    19,
-    29,
-    27,
-    0
-   ]
-  },
-  {
-   "name": "Trail mix oatmeal",
-   "t": 0,
-   "img": 0,
-   "method": "oats",
-   "ids": [
-    19,
-    29,
-    28,
-    31
-   ]
-  },
-  {
-   "name": "Blueberry protein oats",
-   "t": 0,
-   "img": 0,
-   "method": "oats",
-   "ids": [
-    19,
-    29,
-    1,
-    16
-   ]
-  },
-  {
-   "name": "Cinnamon raisin oats",
-   "t": 0,
-   "img": 0,
-   "method": "oats",
-   "ids": [
-    19,
-    29,
-    35,
-    31
-   ]
-  },
-  {
-   "name": "Apple crunch oats",
-   "t": 0,
-   "img": 0,
-   "method": "oats",
-   "ids": [
-    19,
-    29,
-    2,
-    28
-   ]
-  },
-  {
-   "name": "Banana seed oats",
-   "t": 0,
-   "img": 0,
-   "method": "oats",
-   "ids": [
-    19,
-    29,
     0,
+    27
+   ],
+   "steps": [
+    "Peel and break the banana into chunks. Rinse the berries and discard stems.",
+    "Pour soy milk into the blender first. Add banana, berries and peanut butter.",
+    "Blend on low for 10 seconds, then high for 30 seconds. Stop before scraping down the sides.",
+    "Thin with cold water a tablespoon at a time and pour into a tall glass."
+   ],
+   "swap": "Use sunflower seed butter in place of peanut butter.",
+   "source": false
+  },
+  {
+   "t": 0,
+   "name": "Banana cinnamon pancakes",
+   "img": 11,
+   "method": "cakes",
+   "ids": [
+    0,
+    19,
+    35,
+    37
+   ],
+   "steps": [
+    "Mash a very ripe banana until nearly smooth. Whisk in eggs and cinnamon.",
+    "Heat a thin film of oil in a nonstick pan over medium-low heat.",
+    "Spoon 2 tablespoons of batter per pancake. Cook 2–3 minutes until the edges hold together.",
+    "Flip with a thin spatula and cook another 1–2 minutes until the centers reach 160°F. Repeat with remaining batter."
+   ],
+   "swap": "Use a pinch of nutmeg instead of cinnamon.",
+   "source": false
+  },
+  {
+   "t": 0,
+   "name": "Apple cinnamon cottage cheese bowl",
+   "img": 12,
+   "method": "layer",
+   "ids": [
+    38,
+    2,
+    35,
     28
-   ]
+   ],
+   "steps": [
+    "Core the apple, leaving the peel on for crunch. Cut into small cubes.",
+    "Toss the apple with cinnamon until lightly coated.",
+    "Spread cottage cheese in a shallow bowl and pile the apples in the center.",
+    "Sprinkle seeds over the top just before eating."
+   ],
+   "swap": "Use Greek yogurt instead of cottage cheese.",
+   "source": false
+  },
+  {
+   "t": 0,
+   "name": "Green peanut butter smoothie",
+   "img": 13,
+   "method": "blend",
+   "ids": [
+    29,
+    6,
+    0,
+    27
+   ],
+   "steps": [
+    "Wash spinach and remove tough stems. Peel and slice banana.",
+    "Blend spinach with soy milk until no large leaf pieces remain.",
+    "Add banana and peanut butter. Blend on high for 30 seconds until creamy.",
+    "Stop the blender before scraping it down. Add a splash of cold water if too thick."
+   ],
+   "swap": "Use sunflower seed butter instead of peanut butter.",
+   "source": false
+  },
+  {
+   "t": 0,
+   "name": "Black bean breakfast quesadilla",
+   "img": 14,
+   "method": "grill",
+   "ids": [
+    20,
+    11,
+    17,
+    32
+   ],
+   "steps": [
+    "Drain and rinse the beans. Mash half with a fork to bind the filling.",
+    "Scatter cheddar over half the tortilla. Spread beans over the cheese and fold closed.",
+    "Toast in a dry skillet over medium-low heat for 2–3 minutes per side until crisp and melted.",
+    "Rest a minute, cut into wedges and dip in salsa."
+   ],
+   "swap": "Try drained lentils instead of black beans.",
+   "source": false
+  },
+  {
+   "t": 0,
+   "name": "Crispy potato & spinach hash",
+   "img": 15,
+   "method": "hash",
+   "ids": [
+    39,
+    6,
+    37,
+    48
+   ],
+   "steps": [
+    "Scrub the potato and cut into small quarter-inch cubes for even cooking.",
+    "Place in a skillet with 3 tablespoons water per serving. Cover over medium heat for 6–8 minutes until fork-tender.",
+    "Uncover and let water evaporate. Add oil and brown for 5–7 minutes, turning occasionally.",
+    "Stir in garlic powder and spinach for the final minute, just until wilted."
+   ],
+   "swap": "Use a sweet potato cut to the same size.",
+   "source": false
+  },
+  {
+   "t": 0,
+   "name": "Banana peanut butter rice cakes",
+   "img": 16,
+   "method": "stack",
+   "ids": [
+    40,
+    27,
+    0,
+    35
+   ],
+   "steps": [
+    "Lay the rice cakes flat on a plate.",
+    "Divide peanut butter evenly and spread gently to the edges.",
+    "Peel and slice banana into thin coins. Overlap them on each cake.",
+    "Dust with cinnamon and eat immediately while crisp."
+   ],
+   "swap": "Use apple slices instead of banana.",
+   "source": false
   },
   {
    "name": "Berry crunch parfait",
@@ -449,19 +612,34 @@
     16,
     1,
     28
-   ]
+   ],
+   "steps": [
+    "Rinse the blueberries and spread them on a towel to dry.",
+    "Crush a few berries with a fork to make a quick sauce.",
+    "Spoon half the yogurt into a glass and swirl in the crushed berries.",
+    "Layer with remaining yogurt, whole berries and seeds."
+   ],
+   "swap": "Use plain skyr instead of yogurt."
   },
   {
-   "name": "Apple pie yogurt",
    "t": 0,
-   "img": 3,
+   "name": "Apple pie yogurt",
+   "img": 12,
    "method": "layer",
    "ids": [
     16,
     2,
     35,
-    19
-   ]
+    28
+   ],
+   "steps": [
+    "Core and finely dice the apple.",
+    "Stir half the cinnamon through the yogurt until evenly speckled.",
+    "Layer the apple and yogurt in a short glass.",
+    "Finish with sunflower seeds and remaining cinnamon."
+   ],
+   "swap": "Use a ripe pear instead of apple.",
+   "source": false
   },
   {
    "name": "Banana peanut parfait",
@@ -472,29 +650,54 @@
     16,
     0,
     27
-   ]
+   ],
+   "steps": [
+    "Peel the banana and cut it into coins.",
+    "Mash half the banana into the yogurt for sweetness.",
+    "Stir a spoonful of yogurt into the peanut butter to soften it.",
+    "Layer the banana coins with yogurt and swirl the peanut mixture on top."
+   ],
+   "swap": "Use plain skyr instead of yogurt."
   },
   {
-   "name": "Raisin oat yogurt",
    "t": 0,
-   "img": 3,
-   "method": "layer",
+   "name": "Cinnamon raisin breakfast potato",
+   "img": 18,
+   "method": "spud",
    "ids": [
-    16,
+    39,
+    27,
     31,
-    19
-   ]
+    35
+   ],
+   "steps": [
+    "Scrub the potato, pierce it several times and place on a microwave-safe plate.",
+    "Microwave on high 5–8 minutes, turning halfway, until a fork goes through easily.",
+    "Rest 2 minutes. Split carefully away from the steam and fluff the flesh.",
+    "Swirl peanut butter into the center and scatter raisins and cinnamon on top."
+   ],
+   "swap": "Try a sweet potato in place of the russet.",
+   "source": false
   },
   {
-   "name": "Blueberry oat parfait",
    "t": 0,
-   "img": 3,
-   "method": "layer",
+   "name": "Soft scrambled eggs & spinach",
+   "img": 21,
+   "method": "eggs",
    "ids": [
-    16,
-    1,
-    19
-   ]
+    19,
+    6,
+    37,
+    17
+   ],
+   "steps": [
+    "Whisk eggs in a small bowl until uniform.",
+    "Warm oil in a nonstick skillet on medium-low. Add chopped spinach and wilt for 1 minute.",
+    "Pour in eggs and sweep a spatula slowly from the edges to the center.",
+    "Fold in shredded cheddar. Cook until set with no liquid egg and a center temperature of 160°F."
+   ],
+   "swap": "Use mozzarella instead of cheddar.",
+   "source": true
   },
   {
    "name": "Avocado tomato toast",
@@ -505,7 +708,14 @@
     21,
     3,
     4
-   ]
+   ],
+   "steps": [
+    "Slice tomato thinly and blot excess juice.",
+    "Toast bread if desired, or use it soft.",
+    "Scoop avocado into a bowl and crush with a fork, leaving a few small chunks.",
+    "Spread over both slices and top with overlapping tomato."
+   ],
+   "swap": "Use hummus instead of avocado."
   },
   {
    "name": "Egg & spinach sandwich",
@@ -516,7 +726,14 @@
     21,
     18,
     6
-   ]
+   ],
+   "steps": [
+    "Peel the hard-boiled eggs and slice crosswise.",
+    "Pat the spinach dry and divide between the bread slices.",
+    "Arrange egg rounds in a single overlapping layer.",
+    "Close gently and cut in half with a serrated knife."
+   ],
+   "swap": "Use mashed chickpeas instead of boiled eggs."
   },
   {
    "name": "Banana peanut sandwich",
@@ -527,7 +744,14 @@
     21,
     0,
     27
-   ]
+   ],
+   "steps": [
+    "Peel the banana and slice into thin rounds.",
+    "Spread peanut butter across both bread slices.",
+    "Arrange banana slices edge to edge on one half.",
+    "Press together gently and cut diagonally."
+   ],
+   "swap": "Use a diced pear in place of banana."
   },
   {
    "name": "Turkey cheddar sandwich",
@@ -538,7 +762,14 @@
     21,
     14,
     17
-   ]
+   ],
+   "steps": [
+    "Cut cheddar into thin slices or use it shredded.",
+    "Layer cheese directly on one piece of bread.",
+    "Fold turkey loosely into ribbons and arrange over the cheese.",
+    "Top with the second slice and cut across the folds."
+   ],
+   "swap": "Use sliced cooked chicken instead of turkey."
   },
   {
    "name": "Sunrise egg burrito",
@@ -550,7 +781,14 @@
     18,
     32,
     17
-   ]
+   ],
+   "steps": [
+    "Peel and chop hard-boiled eggs into small pieces.",
+    "Mix with shredded cheddar and just enough drained salsa to bind.",
+    "Spoon down the lower center of the tortilla, keeping the sides clear.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use mashed chickpeas instead of boiled eggs."
   },
   {
    "name": "Black bean breakfast wrap",
@@ -561,7 +799,14 @@
     20,
     11,
     3
-   ]
+   ],
+   "steps": [
+    "Drain and rinse black beans and shake dry.",
+    "Mash avocado with half the beans to form a thick spread.",
+    "Spread down the center of the tortilla and scatter whole beans on top.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use pinto beans instead of black beans."
   },
   {
    "name": "Tofu scramble wrap",
@@ -573,7 +818,14 @@
     12,
     6,
     32
-   ]
+   ],
+   "steps": [
+    "Pat the ready-to-eat tofu dry and crumble with a fork.",
+    "Mix with drained salsa until coated, breaking up large pieces.",
+    "Line tortilla with dry spinach and spoon tofu across the leaves.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use drained chickpeas instead of tofu."
   },
   {
    "name": "Garden chicken wrap",
@@ -585,7 +837,14 @@
     9,
     6,
     4
-   ]
+   ],
+   "steps": [
+    "Shred cooked chicken into bite-size strips.",
+    "Slice tomato thinly and blot dry to prevent a soggy wrap.",
+    "Line tortilla with spinach and layer chicken and tomato across the middle.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken."
   },
   {
    "name": "Turkey avocado wrap",
@@ -597,7 +856,14 @@
     14,
     3,
     6
-   ]
+   ],
+   "steps": [
+    "Scoop out avocado and mash until spreadable.",
+    "Spread across the tortilla, leaving an inch clear along the edges.",
+    "Layer dry spinach and folded turkey over the avocado.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use sliced cooked chicken instead of turkey."
   },
   {
    "name": "Tuna cucumber wrap",
@@ -609,7 +875,14 @@
     13,
     5,
     16
-   ]
+   ],
+   "steps": [
+    "Drain tuna thoroughly and flake into a bowl.",
+    "Stir in yogurt a spoonful at a time until just creamy. Serve extra yogurt alongside.",
+    "Cut cucumber into matchsticks and arrange over tuna on the tortilla.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use drained canned salmon instead of tuna."
   },
   {
    "name": "Southwest bean wrap",
@@ -621,7 +894,14 @@
     11,
     30,
     32
-   ]
+   ],
+   "steps": [
+    "Drain corn and rinse black beans.",
+    "Mash half the beans with salsa, then fold in corn and whole beans.",
+    "Spoon a narrow strip of filling across the tortilla. Serve overflow on the side.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use pinto beans instead of black beans."
   },
   {
    "name": "Chickpea crunch wrap",
@@ -633,7 +913,14 @@
     10,
     7,
     6
-   ]
+   ],
+   "steps": [
+    "Drain and rinse chickpeas. Crush them lightly with a fork.",
+    "Scrub and grate carrot, then mix with the chickpeas.",
+    "Line tortilla with dry spinach and press the mixture into a compact strip.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Try drained white beans instead of chickpeas."
   },
   {
    "name": "Cheddar chicken roll",
@@ -645,7 +932,14 @@
     9,
     17,
     32
-   ]
+   ],
+   "steps": [
+    "Shred chicken against the grain into short pieces.",
+    "Toss with salsa and let excess liquid drain off.",
+    "Scatter cheddar on the tortilla and spoon chicken down the center.",
+    "Fold both sides inward. Tuck the lower edge over the filling and roll tightly, leaving the seam underneath."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken."
   },
   {
    "name": "Mediterranean chickpea salad",
@@ -657,7 +951,14 @@
     5,
     4,
     37
-   ]
+   ],
+   "steps": [
+    "Drain and rinse chickpeas. Shake the strainer well.",
+    "Cut cucumber lengthwise and scoop out watery seeds.",
+    "Dice cucumber and tomato into chickpea-size pieces.",
+    "Toss with olive oil and chickpeas until lightly coated."
+   ],
+   "swap": "Try drained white beans instead of chickpeas."
   },
   {
    "name": "Lime lentil salad",
@@ -669,7 +970,14 @@
     5,
     8,
     28
-   ]
+   ],
+   "steps": [
+    "Rinse lentils gently so they stay intact.",
+    "Dice cucumber and pat it dry.",
+    "Squeeze lime over the lentils and fold in cucumber.",
+    "Finish with seeds right before serving."
+   ],
+   "swap": "Use drained white beans instead of lentils."
   },
   {
    "name": "Tuna & white rice salad",
@@ -680,7 +988,14 @@
     13,
     22,
     5
-   ]
+   ],
+   "steps": [
+    "Choose rice labeled ready to eat cold. Separate grains with a fork.",
+    "Drain tuna and flake it into large pieces.",
+    "Quarter cucumber lengthwise, then slice thinly.",
+    "Fold cucumber into rice and scatter tuna on top."
+   ],
+   "swap": "Use drained canned salmon instead of tuna."
   },
   {
    "name": "Chickpea carrot slaw",
@@ -691,7 +1006,14 @@
     10,
     7,
     28
-   ]
+   ],
+   "steps": [
+    "Rinse chickpeas, drain and crush a third with a fork.",
+    "Scrub carrot and grate into long strands.",
+    "Toss the carrot with crushed and whole chickpeas.",
+    "Scatter seeds on top for crunch."
+   ],
+   "swap": "Try drained white beans instead of chickpeas."
   },
   {
    "name": "Spinach chicken salad",
@@ -703,7 +1025,14 @@
     6,
     2,
     28
-   ]
+   ],
+   "steps": [
+    "Wash and dry spinach, then tear large leaves.",
+    "Slice cooked chicken thinly across the grain.",
+    "Core and slice the apple into matchsticks just before eating.",
+    "Arrange chicken on spinach and finish with apple and seeds."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken."
   },
   {
    "name": "Tomato tofu salad",
@@ -715,7 +1044,14 @@
     4,
     5,
     37
-   ]
+   ],
+   "steps": [
+    "Pat tofu dry and cut into half-inch cubes.",
+    "Dice cucumber and tomato to a similar size.",
+    "Toss vegetables with olive oil to coat.",
+    "Fold tofu in gently to avoid breaking the cubes."
+   ],
+   "swap": "Use drained chickpeas instead of tofu."
   },
   {
    "name": "Corn & bean salad",
@@ -726,7 +1062,14 @@
     11,
     30,
     8
-   ]
+   ],
+   "steps": [
+    "Rinse beans and drain corn thoroughly.",
+    "Roll the lime against the counter to release the juice.",
+    "Squeeze lime into a bowl, removing seeds.",
+    "Fold in corn and beans and toss until glossy."
+   ],
+   "swap": "Use pinto beans instead of black beans."
   },
   {
    "name": "Sunny chickpea bowl",
@@ -737,7 +1080,14 @@
     10,
     28,
     8
-   ]
+   ],
+   "steps": [
+    "Rinse and drain chickpeas.",
+    "Mash a quarter of them with squeezed lime juice.",
+    "Stir in the whole chickpeas to coat them in the lime mixture.",
+    "Top with seeds just before eating."
+   ],
+   "swap": "Try drained white beans instead of chickpeas."
   },
   {
    "name": "Lentil corn salad",
@@ -748,7 +1098,14 @@
     15,
     30,
     32
-   ]
+   ],
+   "steps": [
+    "Drain lentils gently and drain corn separately.",
+    "Spoon salsa into a wide bowl and break up large chunks.",
+    "Stir in corn first, then fold in lentils.",
+    "Divide into shallow bowls, spooning salsa from the bottom over each serving."
+   ],
+   "swap": "Use drained white beans instead of lentils."
   },
   {
    "name": "Chickpea raisin salad",
@@ -759,7 +1116,14 @@
     10,
     31,
     28
-   ]
+   ],
+   "steps": [
+    "Rinse chickpeas and pat dry.",
+    "Chop raisins roughly to spread their sweetness through the salad.",
+    "Crush a handful of chickpeas and mix with raisins.",
+    "Fold in remaining chickpeas and sprinkle with seeds."
+   ],
+   "swap": "Try drained white beans instead of chickpeas."
   },
   {
    "name": "Turkey club",
@@ -771,7 +1135,14 @@
     14,
     6,
     4
-   ]
+   ],
+   "steps": [
+    "Slice tomato thinly and blot dry.",
+    "Place dry spinach on both bread slices as a moisture barrier.",
+    "Fold turkey into layers and tuck tomato in the middle.",
+    "Close and cut into triangles."
+   ],
+   "swap": "Use sliced cooked chicken instead of turkey."
   },
   {
    "name": "Cheddar apple sandwich",
@@ -782,7 +1153,14 @@
     21,
     17,
     2
-   ]
+   ],
+   "steps": [
+    "Core the apple and slice paper-thin.",
+    "Arrange half the cheddar on the bread.",
+    "Fan apple slices over the cheese, reserving any extra for the side.",
+    "Add remaining cheese and bread and cut in half."
+   ],
+   "swap": "Use shredded mozzarella instead of cheddar."
   },
   {
    "name": "Chickpea avocado sandwich",
@@ -793,7 +1171,14 @@
     21,
     10,
     3
-   ]
+   ],
+   "steps": [
+    "Rinse chickpeas and shake off excess water.",
+    "Mash avocado until creamy.",
+    "Crush chickpeas into the avocado, leaving some whole for texture.",
+    "Spread thickly between bread slices and serve extra filling alongside."
+   ],
+   "swap": "Try drained white beans instead of chickpeas."
   },
   {
    "name": "Tuna tomato sandwich",
@@ -805,7 +1190,14 @@
     13,
     4,
     6
-   ]
+   ],
+   "steps": [
+    "Drain tuna well and break into small flakes.",
+    "Slice tomato and blot excess juice.",
+    "Line bread with spinach, then layer tuna and tomato.",
+    "Close and slice carefully so the filling stays in place."
+   ],
+   "swap": "Use drained canned salmon instead of tuna."
   },
   {
    "name": "Teriyaki chicken rice",
@@ -817,6 +1209,17 @@
     9,
     25,
     36
+   ],
+   "steps": [
+    "Shred cooked chicken and break up rice clumps.",
+    "Cook the frozen vegetables in a vented microwave-safe dish according to the package. Drain excess water carefully.",
+    "Toss chicken with teriyaki sauce, then fold it into the broccoli and rice.",
+    "Cover loosely and microwave in 1-minute intervals, stirring between rounds until 165°F throughout. Rest 1 minute before uncovering."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken.",
+   "drinks": [
+    "Lime seltzer",
+    "Iced green tea"
    ]
   },
   {
@@ -829,6 +1232,17 @@
     12,
     26,
     33
+   ],
+   "steps": [
+    "Press tofu dry between paper towels and cube it.",
+    "Cook the frozen vegetables in a vented microwave-safe dish according to the package. Drain excess water carefully.",
+    "Drizzle tamari over the rice. Fold in the tofu and mixed vegetables gently.",
+    "Cover loosely and microwave in 1-minute intervals, stirring between rounds until 165°F throughout. Rest 1 minute before uncovering."
+   ],
+   "swap": "Use drained chickpeas instead of tofu.",
+   "drinks": [
+    "Cucumber water",
+    "Ginger iced tea"
    ]
   },
   {
@@ -841,6 +1255,17 @@
     9,
     25,
     17
+   ],
+   "steps": [
+    "Chop chicken into small cubes and shred cheddar.",
+    "Cook the frozen vegetables in a vented microwave-safe dish according to the package. Drain excess water carefully.",
+    "Combine broccoli, chicken and rice. Reserve cheese to sprinkle on for the last 30 seconds of heating.",
+    "Cover loosely and microwave in 1-minute intervals, stirring between rounds until 165°F throughout. Rest 1 minute before uncovering."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken.",
+   "drinks": [
+    "Lemon water",
+    "Unsweetened iced tea"
    ]
   },
   {
@@ -853,6 +1278,17 @@
     9,
     26,
     27
+   ],
+   "steps": [
+    "Whisk peanut butter with warm water a spoonful at a time until pourable.",
+    "Cook the frozen vegetables in a vented microwave-safe dish according to the package. Drain excess water carefully.",
+    "Shred chicken, then mix it with rice, vegetables and the peanut sauce.",
+    "Cover loosely and microwave in 1-minute intervals, stirring between rounds until 165°F throughout. Rest 1 minute before uncovering."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken.",
+   "drinks": [
+    "Mint water",
+    "Lime seltzer"
    ]
   },
   {
@@ -865,6 +1301,17 @@
     12,
     25,
     36
+   ],
+   "steps": [
+    "Drain and cube tofu. Coat cubes with teriyaki sauce.",
+    "Cook the frozen vegetables in a vented microwave-safe dish according to the package. Drain excess water carefully.",
+    "Spread rice in the dish and nestle the glazed tofu between broccoli florets.",
+    "Cover loosely and microwave in 1-minute intervals, stirring between rounds until 165°F throughout. Rest 1 minute before uncovering."
+   ],
+   "swap": "Use drained chickpeas instead of tofu.",
+   "drinks": [
+    "Orange seltzer",
+    "Iced jasmine tea"
    ]
   },
   {
@@ -877,6 +1324,17 @@
     30,
     22,
     32
+   ],
+   "steps": [
+    "Drain corn and rinse beans.",
+    "Fluff rice labeled ready to eat cold and divide among bowls.",
+    "Arrange beans and corn in separate rows over rice.",
+    "Spoon salsa down the center and mix just before eating."
+   ],
+   "swap": "Use pinto beans instead of black beans.",
+   "drinks": [
+    "Lime water",
+    "Hibiscus iced tea"
    ]
   },
   {
@@ -889,6 +1347,17 @@
     24,
     3,
     32
+   ],
+   "steps": [
+    "Rinse beans and lightly crush half with a fork.",
+    "Mash avocado and mix it with a spoonful of salsa.",
+    "Spread beans down the center of each soft corn tortilla.",
+    "Top with avocado and remaining salsa and fold gently."
+   ],
+   "swap": "Use pinto beans instead of black beans.",
+   "drinks": [
+    "Watermelon agua fresca",
+    "Mint water"
    ]
   },
   {
@@ -901,6 +1370,18 @@
     9,
     4,
     32
+   ],
+   "steps": [
+    "Rinse beans and shred cooked chicken.",
+    "Dice the tomato, saving the juices.",
+    "Stir salsa into the tomato juices to make a light dressing.",
+    "Toss chicken and beans with dressing and scatter tomato over the top."
+   ],
+   "source": true,
+   "swap": "Use pinto beans instead of black beans.",
+   "drinks": [
+    "Cucumber water",
+    "Iced black tea"
    ]
   },
   {
@@ -913,6 +1394,17 @@
     30,
     28,
     32
+   ],
+   "steps": [
+    "Drain corn, then rinse beans and pat dry.",
+    "Mash a spoonful of beans with salsa to thicken it.",
+    "Toss whole beans and corn in the salsa mixture.",
+    "Sprinkle sunflower seeds on top just before eating."
+   ],
+   "swap": "Use pinto beans instead of black beans.",
+   "drinks": [
+    "Lime seltzer",
+    "Iced peppermint tea"
    ]
   },
   {
@@ -925,6 +1417,17 @@
     22,
     8,
     30
+   ],
+   "steps": [
+    "Drain corn and rinse beans.",
+    "Separate grains of rice labeled ready to eat cold with a fork.",
+    "Squeeze lime over rice and toss to distribute the juice.",
+    "Fold in corn and beans gently so the grains stay separate."
+   ],
+   "swap": "Use pinto beans instead of black beans.",
+   "drinks": [
+    "Orange water",
+    "Hibiscus iced tea"
    ]
   },
   {
@@ -937,6 +1440,17 @@
     24,
     32,
     30
+   ],
+   "steps": [
+    "Drain corn and rinse beans.",
+    "Mash half the beans with salsa to make a spread.",
+    "Divide spread among soft corn tortillas and add the remaining beans.",
+    "Top with corn and fold each tortilla around the filling."
+   ],
+   "swap": "Use pinto beans instead of black beans.",
+   "drinks": [
+    "Basil lemon water",
+    "Peach iced tea"
    ]
   },
   {
@@ -948,6 +1462,18 @@
     23,
     34,
     9
+   ],
+   "steps": [
+    "Bring a pot of water to a rolling boil. Cook penne according to the box until tender with a slight bite.",
+    "Shred cooked chicken while the penne boils.",
+    "Reserve a little cooking water, drain the pasta and return it to the pot.",
+    "Stir chicken and marinara into the drained pasta, loosening the sauce with reserved water.",
+    "Heat over medium-low, stirring until the mixture reaches 165°F. Add pasta water a spoonful at a time if too thick."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken.",
+   "drinks": [
+    "Rosemary seltzer",
+    "Iced black tea"
    ]
   },
   {
@@ -959,6 +1485,18 @@
     23,
     34,
     15
+   ],
+   "steps": [
+    "Bring a pot of water to a rolling boil. Cook penne according to the box until tender with a slight bite.",
+    "Drain and rinse lentils. Mash half to give the sauce body.",
+    "Reserve a little cooking water, drain the pasta and return it to the pot.",
+    "Stir lentils and marinara into the drained penne and add a splash of pasta water.",
+    "Heat over medium-low, stirring until the mixture reaches 165°F. Add pasta water a spoonful at a time if too thick."
+   ],
+   "swap": "Use drained white beans instead of lentils.",
+   "drinks": [
+    "Lemon seltzer",
+    "Mint iced tea"
    ]
   },
   {
@@ -971,6 +1509,19 @@
     34,
     6,
     17
+   ],
+   "steps": [
+    "Bring a pot of water to a rolling boil. Cook penne according to the box until tender with a slight bite.",
+    "Tear spinach into small pieces and grate cheddar.",
+    "Reserve a little cooking water, drain the pasta and return it to the pot.",
+    "Toss penne with marinara and spinach until the leaves wilt. Reserve the cheddar.",
+    "Heat over medium-low, stirring until the mixture reaches 165°F. Add pasta water a spoonful at a time if too thick.",
+    "Take the pot off the heat and fold in shredded cheddar a little at a time."
+   ],
+   "swap": "Use baby kale instead of spinach.",
+   "drinks": [
+    "Cucumber water",
+    "Orange seltzer"
    ]
   },
   {
@@ -982,6 +1533,18 @@
     23,
     34,
     10
+   ],
+   "steps": [
+    "Bring a pot of water to a rolling boil. Cook penne according to the box until tender with a slight bite.",
+    "Rinse chickpeas and crush a few with the back of a spoon.",
+    "Reserve a little cooking water, drain the pasta and return it to the pot.",
+    "Stir chickpeas and marinara through drained pasta so the sauce fills the tubes.",
+    "Heat over medium-low, stirring until the mixture reaches 165°F. Add pasta water a spoonful at a time if too thick."
+   ],
+   "swap": "Try drained white beans instead of chickpeas.",
+   "drinks": [
+    "Lemon water",
+    "Iced green tea"
    ]
   },
   {
@@ -993,6 +1556,18 @@
     23,
     34,
     13
+   ],
+   "steps": [
+    "Bring a pot of water to a rolling boil. Cook penne according to the box until tender with a slight bite.",
+    "Drain tuna thoroughly and separate into large flakes.",
+    "Reserve a little cooking water, drain the pasta and return it to the pot.",
+    "Coat penne with marinara and fold in tuna gently to keep the pieces intact.",
+    "Heat over medium-low, stirring until the mixture reaches 165°F. Add pasta water a spoonful at a time if too thick."
+   ],
+   "swap": "Use drained canned salmon instead of tuna.",
+   "drinks": [
+    "Ginger seltzer",
+    "Jasmine iced tea"
    ]
   },
   {
@@ -1006,6 +1581,17 @@
     12,
     33,
     22
+   ],
+   "steps": [
+    "Pat tofu dry, cube it and separate rice grains with a fork.",
+    "Heat oil in a wide skillet over medium heat. Cook frozen vegetables as directed on the package, stirring until excess moisture evaporates.",
+    "Push vegetables aside. Brown tofu in the center for 2 minutes, then stir in rice and tamari.",
+    "Stir until heated through to 165°F. If the sauce sticks, loosen with a spoonful of water and scrape up the browned bits."
+   ],
+   "swap": "Use drained chickpeas instead of tofu.",
+   "drinks": [
+    "Pineapple water",
+    "Ginger iced tea"
    ]
   },
   {
@@ -1018,6 +1604,17 @@
     37,
     9,
     36
+   ],
+   "steps": [
+    "Slice cooked chicken thinly against the grain.",
+    "Heat oil in a wide skillet over medium heat. Cook frozen vegetables as directed on the package, stirring until excess moisture evaporates.",
+    "Add chicken to the vegetables and drizzle teriyaki around the edge of the pan. Toss to glaze.",
+    "Stir until heated through to 165°F. If the sauce sticks, loosen with a spoonful of water and scrape up the browned bits."
+   ],
+   "swap": "Use fully cooked turkey instead of chicken.",
+   "drinks": [
+    "Mint water",
+    "Iced green tea"
    ]
   },
   {
@@ -1030,6 +1627,17 @@
     37,
     12,
     27
+   ],
+   "steps": [
+    "Cube tofu and whisk peanut butter with warm water until it pours in a ribbon.",
+    "Heat oil in a wide skillet over medium heat. Cook frozen vegetables as directed on the package, stirring until excess moisture evaporates.",
+    "Brown tofu beside the vegetables for 2 minutes. Lower heat before stirring in peanut sauce.",
+    "Stir until heated through to 165°F. If the sauce sticks, loosen with a spoonful of water and scrape up the browned bits."
+   ],
+   "swap": "Use drained chickpeas instead of tofu.",
+   "drinks": [
+    "Lime seltzer",
+    "Peach iced tea"
    ]
   },
   {
@@ -1042,6 +1650,242 @@
     37,
     10,
     36
+   ],
+   "steps": [
+    "Drain and rinse chickpeas, then pat dry to limit splattering.",
+    "Heat oil in a wide skillet over medium heat. Cook frozen vegetables as directed on the package, stirring until excess moisture evaporates.",
+    "Stir chickpeas into the vegetables and cook for 2 minutes. Add teriyaki in the last minute to avoid scorching.",
+    "Stir until heated through to 165°F. If the sauce sticks, loosen with a spoonful of water and scrape up the browned bits."
+   ],
+   "swap": "Try drained white beans instead of chickpeas.",
+   "drinks": [
+    "Iced jasmine tea",
+    "Cucumber water"
+   ]
+  },
+  {
+   "t": 1,
+   "name": "Chicken tortilla soup",
+   "img": 17,
+   "method": "soup",
+   "ids": [
+    44,
+    9,
+    32,
+    11,
+    24
+   ],
+   "steps": [
+    "Cut tortillas into strips. Toast in a dry saucepan over medium heat for 2 minutes, then set aside.",
+    "Drain and rinse beans. Shred cooked chicken into short pieces.",
+    "Pour broth and salsa into the pan. Add beans and chicken and bring to a simmer.",
+    "Simmer 5–7 minutes until chicken reaches 165°F. Top each bowl with tortilla strips."
+   ],
+   "swap": "Replace chicken with canned corn for a meatless bowl.",
+   "source": true
+  },
+  {
+   "t": 1,
+   "name": "Southwest stuffed potato",
+   "img": 18,
+   "method": "spud",
+   "ids": [
+    39,
+    11,
+    17,
+    32
+   ],
+   "steps": [
+    "Scrub and pierce the potato all over. Microwave on a microwave-safe plate 5–8 minutes, turning once, until soft.",
+    "Drain beans and stir with salsa in a microwave-safe bowl. Cover loosely and heat until steaming.",
+    "Split the potato carefully. Fluff the inside with a fork and add the beans.",
+    "Scatter cheddar over the top and microwave 20–30 seconds to melt."
+   ],
+   "swap": "Swap beans for drained lentils.",
+   "source": false
+  },
+  {
+   "t": 1,
+   "name": "Turkey avocado pita pockets",
+   "img": 19,
+   "method": "wrap",
+   "ids": [
+    41,
+    14,
+    3,
+    4,
+    6
+   ],
+   "steps": [
+    "Cut the pita across the middle and gently open both pockets.",
+    "Mash avocado and smear it on the inside of each pocket.",
+    "Dry the spinach and thinly slice tomato. Pat the slices dry.",
+    "Line pockets with spinach and tuck in folded turkey and tomato."
+   ],
+   "swap": "Use cooked chicken instead of turkey.",
+   "source": false
+  },
+  {
+   "t": 1,
+   "name": "Cold peanut penne salad",
+   "img": 20,
+   "method": "noodle",
+   "ids": [
+    23,
+    27,
+    33,
+    7,
+    8
+   ],
+   "steps": [
+    "Boil penne according to the package. Drain, rinse under cold running water and shake dry.",
+    "Whisk peanut butter with tamari and squeezed lime. Loosen with a spoonful of water until pourable.",
+    "Grate the carrot on the large holes of a grater.",
+    "Toss penne with the sauce, then fold in carrot for crunch. Serve chilled."
+   ],
+   "swap": "Use sunflower seed butter instead of peanut butter.",
+   "source": false
+  },
+  {
+   "t": 1,
+   "name": "Creamy egg salad sandwich",
+   "img": 6,
+   "method": "stack",
+   "ids": [
+    21,
+    18,
+    16,
+    5
+   ],
+   "steps": [
+    "Peel the cooked eggs and separate yolks from whites.",
+    "Mash yolks with a spoonful of yogurt until creamy. Chop whites and fold them in.",
+    "Slice cucumber thinly and pat dry. Layer cucumber and egg salad between bread slices.",
+    "Halve the sandwich and serve remaining yogurt and cucumber as a side."
+   ],
+   "swap": "Use avocado instead of yogurt for the filling.",
+   "source": true
+  },
+  {
+   "t": 2,
+   "name": "Vegetable egg fried rice",
+   "img": 21,
+   "method": "fried",
+   "ids": [
+    19,
+    26,
+    22,
+    33,
+    37
+   ],
+   "steps": [
+    "Break up rice clumps and beat eggs in a separate bowl.",
+    "Heat half the oil in a large skillet. Scramble eggs until set at 160°F and transfer to a clean plate.",
+    "Add remaining oil. Cook frozen vegetables according to package instructions, letting excess moisture evaporate.",
+    "Add rice and tamari. Stir over medium-high heat for 3 minutes, then fold eggs back in and heat to 165°F."
+   ],
+   "swap": "Use crumbled ready-to-eat tofu instead of eggs.",
+   "source": false,
+   "drinks": [
+    "Mint iced tea",
+    "Mango seltzer"
+   ]
+  },
+  {
+   "t": 2,
+   "name": "Coconut chickpea curry",
+   "img": 22,
+   "method": "soup",
+   "ids": [
+    10,
+    42,
+    43,
+    22,
+    6
+   ],
+   "steps": [
+    "Drain and rinse chickpeas. Shake the coconut milk before measuring.",
+    "Warm curry powder in a saucepan over medium-low heat for 20 seconds until fragrant.",
+    "Add coconut milk and chickpeas. Simmer gently for 6 minutes, crushing a few beans to thicken the sauce.",
+    "Fold in rice and spinach. Stir until wilted and heated to 165°F, adding water if the sauce thickens too much."
+   ],
+   "swap": "Try canned lentils instead of chickpeas.",
+   "source": false,
+   "drinks": [
+    "Lime seltzer",
+    "Hibiscus iced tea"
+   ]
+  },
+  {
+   "t": 2,
+   "name": "Bean & cheese enchiladas",
+   "img": 23,
+   "method": "bake",
+   "ids": [
+    24,
+    11,
+    17,
+    45
+   ],
+   "steps": [
+    "Heat oven to 375°F. Spread a thin layer of enchilada sauce over a small baking dish.",
+    "Mash drained beans with half the cheddar. Soften tortillas in the warming oven wrapped in foil for 5 minutes.",
+    "Divide filling among tortillas, roll gently and set seam-side down. Cover with remaining sauce and cheese.",
+    "Bake 18–22 minutes until bubbling and 165°F in the center. Rest 3 minutes before serving."
+   ],
+   "swap": "Use mozzarella in place of cheddar.",
+   "source": true,
+   "drinks": [
+    "Lemon seltzer",
+    "Iced black tea"
+   ]
+  },
+  {
+   "t": 2,
+   "name": "Chicken marinara pita pizza",
+   "img": 24,
+   "method": "pizza",
+   "ids": [
+    41,
+    9,
+    34,
+    47
+   ],
+   "steps": [
+    "Heat oven to 425°F. Place pita on a baking sheet and toast for 3 minutes.",
+    "Spoon a thin layer of marinara over the center, leaving a narrow rim.",
+    "Scatter shredded cooked chicken and torn mozzarella on top.",
+    "Bake 8–10 minutes until chicken reaches 165°F. Slice into wedges and serve with extra marinara for dipping."
+   ],
+   "swap": "Use shredded cheddar instead of mozzarella.",
+   "source": true,
+   "drinks": [
+    "Strawberry water",
+    "Mint iced tea"
+   ]
+  },
+  {
+   "t": 2,
+   "name": "Basil pesto chicken penne",
+   "img": 5,
+   "method": "noodle",
+   "ids": [
+    23,
+    9,
+    46,
+    4
+   ],
+   "steps": [
+    "Boil penne according to the package. Reserve a little cooking water and drain.",
+    "Dice the tomato and shred the cooked chicken.",
+    "Return pasta and chicken to the pan with a splash of cooking water. Stir over low heat until chicken reaches 165°F.",
+    "Remove from heat. Toss with pesto, loosening with cooking water as needed, then fold in tomato."
+   ],
+   "swap": "Use marinara instead of pesto for a nut-free sauce if the label permits.",
+   "source": true,
+   "drinks": [
+    "Lemon water",
+    "Peach iced tea"
    ]
   }
  ]

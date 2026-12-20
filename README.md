@@ -10,8 +10,8 @@ Choose Plan My Week to set a budget, days, dietary restrictions, equipment and t
 
 - index.html and style.css provide the responsive interface.
 - app.js contains the planner, recipe methods, shopping calculations, storage and views.
-- recipes.json contains a food table and 60 recipes. Food rows store name, amount, unit, USD, kcal, protein grams and grocery category. Recipes reference zero-based ingredient IDs, method, meal type and photo tile.
-- hero.jpg and meals.jpg are AI-generated illustrations of serving ideas. Nine food photos are shared across related recipes.
+- recipes.json contains a food table and 70 recipes. Food rows store name, amount, unit, USD, kcal, protein grams and grocery category. Recipes reference zero-based ingredient IDs, method, meal type and photo tile.
+- hero.jpg, variety.jpg and meals.jpg are AI-generated illustrations of serving ideas. 25 food photos are shared across related recipes.
 
 For GitHub Pages push these files to main. In Settings → Pages select Deploy from a branch, main and / (root). No build, accounts or API keys required.
 
@@ -22,3 +22,5 @@ The planner tries randomized rankings and a low-cost pass. It may miss feasible 
 Prices estimate portions consumed, not local retail package sizes. Pantry entries cover the whole plan until expired and do not track depletion. Recheck dates before eating. Nutrition is approximate and the planner does not target total daily energy or medical needs. Allergy matching checks listed ingredients and common names only. Verify labels, hidden ingredients, certified gluten-free products and cross-contact independently. Choose plant-based bread and tortillas for vegan meals. Use ready-to-eat proteins and rice, follow package directions and check temperatures. See [FoodSafety.gov](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
 Recipe and grocery quantities use approximate U.S. volumes, based on ingredient-specific teaspoons per serving in app.js. One cup equals 16 tablespoons or 48 teaspoons. Counts and slices stay in their original units. Nutrition and cost use the original portions.
+
+The library includes 20 oat-free breakfast options, 25 lunches and 25 dinners. Optional beverage suggestions do not change grocery or nutrition totals. Selected recipes are original student-friendly adaptations inspired by [Oh Sweet Basil](https://ohsweetbasil.com/easy-college-meals/). Retired breakfast IDs are removed from favorites and affected plans must be regenerated to avoid silently changing ingredients.
