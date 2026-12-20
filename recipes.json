@@ -253,12 +253,12 @@
    5
   ],
   [
-   "sunflower seeds",
-   25.0,
+   "golden raisins",
+   20,
    "g",
-   0.22,
-   145,
-   5,
+   0.15,
+   60,
+   1,
    5
   ],
   [
@@ -710,7 +710,7 @@
     "Blend on low for 10 seconds, then high for 30 seconds. Stop before scraping down the sides.",
     "Thin with cold water a tablespoon at a time and pour into a tall glass."
    ],
-   "swap": "Use sunflower seed butter in place of peanut butter.",
+   "swap": "Try smooth almond butter instead of peanut butter if tree nuts are suitable for you.",
    "source": false,
    "tip": "If the fruit spins above the blades, stop the blender, pour in a little reserved milk and pulse twice before blending again."
   },
@@ -740,7 +740,7 @@
   {
    "t": 0,
    "name": "Apple cinnamon cottage cheese bowl",
-   "img": 3,
+   "img": 103,
    "method": "layer",
    "ids": [
     38,
@@ -754,11 +754,11 @@
     "Cut the apple into quarters around the core, lay each quarter flat and slice into quarter-inch cubes.",
     "Toss the apple with cinnamon until lightly coated.",
     "Spread cottage cheese in a shallow bowl and pile the apples in the center.",
-    "Sprinkle seeds over the top just before eating."
+    "Scatter golden raisins over the cinnamon apples and serve."
    ],
    "swap": "Use Greek yogurt instead of cottage cheese.",
    "source": false,
-   "tip": "If packing for later, put the seeds in a small dry container. Stir the fruit juices back into the cheese before adding the seeds."
+   "tip": "If packing ahead, keep the fruit separate and fold it into the cottage cheese just before eating."
   },
   {
    "t": 0,
@@ -779,7 +779,7 @@
     "Add banana and peanut butter. Blend on high for 30 seconds until creamy.",
     "Stop the blender before scraping it down. Add a splash of cold water if too thick."
    ],
-   "swap": "Use sunflower seed butter instead of peanut butter.",
+   "swap": "Try smooth almond butter instead of peanut butter if tree nuts are suitable for you.",
    "source": false,
    "tip": "If you can still see long green threads, blend for another 15 seconds. Let the foam settle briefly before pouring."
   },
@@ -853,30 +853,30 @@
    "tip": "Keep banana slices in a single layer so they stay in place when you bite. Pack the fruit separately if taking this to class."
   },
   {
-   "name": "Berry crunch parfait",
+   "name": "Strawberry blueberry parfait",
    "t": 0,
-   "img": 8,
+   "img": 104,
    "method": "layer",
    "ids": [
     16,
     1,
-    28
+    50
    ],
    "steps": [
     "Use a clear glass or jar with room at the top for stirring. Set aside a few whole berries for the last layer.",
-    "Rinse the blueberries and spread them on a towel to dry.",
+    "Rinse and dry both berries. Remove the strawberry tops and slice the fruit thinly.",
     "Press the softest berries against the side of a bowl until they release enough juice to streak the yogurt.",
     "Stir a spoonful of yogurt into the berry juice to make a streaky purple sauce.",
     "Spoon half the yogurt into a glass and swirl in the crushed berries.",
-    "Layer with remaining yogurt, whole berries and seeds."
+    "Layer the remaining yogurt with sliced strawberries and whole blueberries."
    ],
    "swap": "Use plain skyr instead of yogurt.",
-   "tip": "For distinct layers, slide each spoonful down the inside of the glass. Add seeds last so they stay crunchy."
+   "tip": "Slide the strawberry slices against the glass before adding the yogurt to keep the layers visible."
   },
   {
    "t": 0,
    "name": "Apple pie yogurt",
-   "img": 9,
+   "img": 105,
    "method": "layer",
    "ids": [
     16,
@@ -890,7 +890,7 @@
     "Cut the apple into thin planks, stack two at a time and dice into small pieces that fit easily on a spoon.",
     "Stir half the cinnamon through the yogurt until evenly speckled.",
     "Layer the apple and yogurt in a short glass.",
-    "Finish with sunflower seeds and remaining cinnamon."
+    "Finish with golden raisins and the remaining cinnamon."
    ],
    "swap": "Use a ripe pear instead of apple.",
    "source": false,
@@ -1366,12 +1366,12 @@
     "Close gently, halve with a serrated knife and serve with the apple."
    ],
    "tip": "Leave a narrow border around the jam to keep it from squeezing out.",
-   "swap": "Try sunflower seed butter instead of peanut butter."
+   "swap": "Try smooth almond butter instead of peanut butter if tree nuts are suitable for you."
   },
   {
    "name": "Spinach chicken salad",
    "t": 1,
-   "img": 30,
+   "img": 106,
    "method": "toss",
    "ids": [
     9,
@@ -1382,10 +1382,10 @@
    "steps": [
     "Choose a broad salad bowl. Wash the apple and remove any tough spinach stems.",
     "Rinse the spinach thoroughly under cool running water and tear large leaves into bite-size pieces.",
-    "Dry the leaves thoroughly with a clean towel or salad spinner. Wet leaves can make the sunflower seeds soften quickly.",
+    "Dry the spinach with a clean towel or salad spinner so the leaves stay crisp.",
     "Slice cooked chicken thinly across the grain.",
     "Core and slice the apple into matchsticks just before eating.",
-    "Arrange chicken on spinach and finish with apple and seeds."
+    "Arrange the chicken over the spinach and top with apple and golden raisins."
    ],
    "swap": "Use fully cooked turkey instead of chicken.",
    "tip": "If packing for class, keep the chicken chilled and cut the apple as close to serving as possible. Toss the components together just before eating."
@@ -2543,7 +2543,7 @@
     "Fold in half the chips and scatter the rest on top. Leave half the mug empty for expansion.",
     "Microwave for 60 seconds, then in 15-second bursts until thick and fudgy. Rest 1 minute before eating."
    ],
-   "swap": "Use sunflower seed butter instead of peanut butter.",
+   "swap": "Try smooth almond butter instead of peanut butter if tree nuts are suitable for you.",
    "storage": "Mix just before microwaving. Enjoy warm for the softest texture.",
    "wait": 0,
    "source": false,
@@ -2573,7 +2573,7 @@
     "Press chocolate chips into the spread and top with the remaining coins.",
     "Freeze on parchment for 1 hour. Let soften slightly before biting."
    ],
-   "swap": "Try sunflower seed butter instead of peanut butter.",
+   "swap": "Try smooth almond butter instead of peanut butter if tree nuts are suitable for you.",
    "storage": "Transfer frozen bites to a sealed container and use within two weeks.",
    "wait": 60,
    "source": false,
@@ -2634,7 +2634,7 @@
     "Spread an even layer over each rice cake without pressing too hard.",
     "Sprinkle with chocolate chips and press lightly so they stick."
    ],
-   "swap": "Use sunflower seed butter instead of peanut butter.",
+   "swap": "Try smooth almond butter instead of peanut butter if tree nuts are suitable for you.",
    "storage": "Pack the toppings separately and assemble at serving time to keep the cakes crisp.",
    "wait": 0,
    "source": false,

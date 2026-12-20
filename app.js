@@ -11,7 +11,7 @@ eggs:[3,5,5,'Stovetop'], soup:[5,10,4,'Stovetop'], noodle:[5,15,4,'Stovetop'],
 fried:[4,12,10,'Stovetop'], bake:[12,22,0,'Oven'], pizza:[7,13,0,'Oven'],
 layer:[4,0,0,''],stack:[5,0,0,''],wrap:[5,0,0,''],toss:[5,0,0,''],
 heat:[4,8,1,'Microwave'],pasta:[5,14,3,'Stovetop'],pan:[5,10,8,'Stovetop']}
-fetch('recipes.json?v=6').then(x=>x.json()).then(([foods,recipes])=>{
+fetch('recipes.json?v=7').then(x=>x.json()).then(([foods,recipes])=>{
  F=foods;R=recipes.map((r,id)=>{
  let [a,c,h,tool]=r.timing||methods[r.method],val=i=>sum(r.ids.map(j=>F[j][i]))
  return {...r,id,a,c,h,tool,total:a+c+(r.wait||0),cost:val(3),cal:val(4),protein:val(5),level:r.method=='pan'?1:0}
@@ -30,6 +30,18 @@ fetch('recipes.json?v=6').then(x=>x.json()).then(([foods,recipes])=>{
    if(s.plan.some(i=>changed.includes(i))){s.plan=[];s.sweets={};s.ticks={};s.refreshPlan=true}
    s.libraryVersion=6;save()
  }
+ if(s.libraryVersion<7){
+   delete s.stock[28]
+   delete s.ticks.g28
+   s.p.have=words(s.p.have).filter(x=>!/(sunflower|tuna|lentil)/i.test(x)).join(', ')
+   if(s.plan.some(i=>[3,8,9,30].includes(i))){
+     delete s.ticks.g50
+     if(s.plan.some(i=>!fits(R[i],s.p))||totalCost()>s.p.budget+.00001){
+       s.plan=[];s.sweets={};s.ticks={};s.refreshPlan=true
+     }
+   }
+   s.libraryVersion=7;save()
+ }
  go(0)
 }).catch(e=>{main.textContent='Could not load Campus Kitchen. Serve this folder over HTTP and refresh.';console.error(e)})
 function modal(html){pop.innerHTML=btn('×','pop.close()','close')+html;pop.querySelector('button').ariaLabel='Close';if(!pop.open)pop.showModal();pop.scrollTop=0}
@@ -38,8 +50,8 @@ function heart(id){return btn(s.fav.includes(id)?'♥':'♡',`favorite(${id})`, 
 function favorite(id){s.fav=s.fav.includes(id)?s.fav.filter(x=>x!=id):[...s.fav,id];save();draw();if(pop.open)pop.querySelector('.heart').outerHTML=heart(id)}
 function dishImage(r,detail=false){
  if(r.img>=99){
- const i=r.img-99,y=detail?15:23
- return `<span class="dish ${detail?'fullDish':''}" role="img" aria-label="${r.name}" style="background-image:url(photos/set-11.jpg);background-size:204% auto;background-position:${i%2?99:1}% ${i<2?y:100-y}%"></span>`
+ const i=(r.img-99)%4,y=detail?15:23
+ return `<span class="dish ${detail?'fullDish':''}" role="img" aria-label="${r.name}" style="background-image:url(photos/set-${r.img>=103?12:11}.jpg);background-size:204% auto;background-position:${i%2?99:1}% ${i<2?y:100-y}%"></span>`
  }
  const col=r.img%3,row=Math.floor(r.img/3)%3
  const pos=detail?[4.19,50,95.81]:[6.52,50,93.48]
@@ -76,7 +88,7 @@ function recipe(id,n=s.p.people){
 // Approximate US teaspoons per serving, keyed by food ID. Scale before formatting.
 const volumes = {
   1:19, 6:56, 9:34, 10:48, 11:45, 12:30, 13:48, 14:32, 15:24,
-  16:39, 17:12, 19:36, 22:45, 23:42, 25:32, 26:32, 27:6, 28:9,
+  16:39, 17:12, 19:36, 22:45, 23:42, 25:32, 26:32, 27:6, 28:6,
   29:40, 30:24, 31:9, 32:9, 33:2, 34:24, 35:0.375, 36:4, 37:2,38:24,42:24,43:1,44:48,45:24,46:6,47:24,48:0.5,49:3,50:24,51:24,52:6,53:3,54:6,55:6,56:3,59:16,60:3,61:3,63:1,64:36,65:24,66:24,67:24,68:48,70:0.25,71:48
 }
 function fraction(value) {
@@ -151,7 +163,7 @@ function generate(e){
  if(e){let data=new FormData(e.target);for(let [k,v] of data)p[k]=typeof s.p[k]=='number'?+v:v
  for(let k of ['gear','diet','prep','busy'])p[k]=data.getAll(k)}
  function fail(msg){if(e)$('[role=alert]').textContent=msg;else modal('<h2>Plan unchanged</h2>'+msg)}
- if(words(p.allergy).some(x=>!matches(x).length&&!['shellfish','fish','oat','oats','tofu','tuna','lentil','lentils'].includes(x)))return fail('Unrecognized allergy. Use a specific ingredient name or a common allergen such as milk, egg or wheat.')
+ if(words(p.allergy).some(x=>!matches(x).length&&!['shellfish','fish','oat','oats','tofu','tuna','lentil','lentils','sunflower','sunflower seeds','sunflower seed','sunflower seed butter'].includes(x)))return fail('Unrecognized allergy. Use a specific ingredient name or a common allergen such as milk, egg or wheat.')
  let pool=R.filter(r=>fits(r,p)),best,score=-Infinity,likes=words(p.like).flatMap(matches)
  if(types.some((_,t)=>!pool.some(r=>r.t==t)))return fail('No complete day matches your dietary, allergy and equipment settings. Review the filters or available appliances.')
  const minimum=types.map((_,t)=>Math.min(...pool.filter(r=>r.t===t).map(r=>cost(r,p))))
